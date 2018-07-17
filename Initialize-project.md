@@ -1,11 +1,11 @@
 # Requirements
-* Composer
+* [Composer](https://getcomposer.org/download/)
 # Clone source
 First, you need to clone source code from github:
 ```
 git clone https://github.com/cvn-intern-2018/seat-map.git seatmap
 ```
-Then install project's vendor
+Then install the project's vendor
 ```
 cd seatmap
 composer update
@@ -19,7 +19,7 @@ _**Note**: Write down your accounts and passwords because you will need it to co
 
 
 # Config system
-Create a `.env` file in the root of the project and copy those config to it. 
+Create a `.env` file in the root of the project and copy those configs to it. 
 ```
 APP_NAME=Laravel
 APP_ENV=local
