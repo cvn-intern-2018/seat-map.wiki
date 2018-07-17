@@ -3,11 +3,11 @@
 # Clone source
 First, you need to clone source code from github:
 ```
-git clone https://github.com/cvn-intern-2018/seat-map.git seatmap
+git clone https://github.com/cvn-intern-2018/seat-map.git seat-map
 ```
 Then install the project's vendor
 ```
-cd seatmap
+cd seat-map
 composer update
 ```
 # Initialize database
@@ -65,7 +65,12 @@ MIX_PUSHER_APP_CLUSTER="${PUSHER_APP_CLUSTER}"
 ```
 Update the values of `YOUR_DATABASE_NAME`, `YOUR_DATABASE_ADMIN_NAME`, `YOUR_DATABASE_ADMIN_PASSWORD`, `YOUR_DATABASE_USER_NAME`, `YOUR_DATABASE_USER_PASSWORD` as the values of your database you have configured.
 
-After everything's configured open a command-line/terminal at your project root and try to start the project by:
+Then, generate application key by open a command-line/terminal at your project root and enter:
+```
+php artisan key:generate
+```
+
+After everything's configured, try to start the project by:
 ```
 php artisan serve
 ```
