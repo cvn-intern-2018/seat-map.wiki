@@ -74,3 +74,16 @@ After everything's configured, try to start the project by:
 ```
 php artisan serve
 ```
+# Seeding data 
+To set some test data for the project, first make sure there no data in your database (empty tables only). Then open terminal at the root of the project and type:
+```
+php artisan db:seed 
+```
+You can preview your seeding data at `database/seeds`.
+You can also create your seeding data by command
+```
+php artisan make:seeder YourSeederName
+```
+Your seeder file will be create in the same folder. Insert some seeding data just like other seeder file in that folder then add your seeder to the `DatabaseSeeder.php` file.
+
+Read more on [Laravel Seeding Document](https://laravel.com/docs/5.6/seeding)
