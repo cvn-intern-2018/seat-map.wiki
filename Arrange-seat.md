@@ -1,5 +1,6 @@
 * [Specification](#specification)
   * [Arrange seat](#arrange-seat)
+  * [Arrange seat - Delete seat map](#arrange-seat-delete)
   * [Summary](#summary)
     * [Item descriptions](#item-descriptions)
     * [Operations](#operations)
@@ -19,7 +20,9 @@
 
 # <a name="specification">Specification</a>
 ## <a name="arrange-seat">Arrange seat</a>
-![Login page](https://imgur.com/V7OlsM8.jpg)
+![Arrange seat](https://imgur.com/V7OlsM8.jpg)
+## <a name="arrange-seat-delete">Arrange seat - Delete seat map</a>
+![Arrange seat - Delete seat map](https://imgur.com/wxJ38Nm.jpg)
 
 ## <a name="summary">Summary</a>
 When admin user click on `Add seat map` button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
@@ -36,10 +39,27 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 * Item-9: Arranged user's information box.
 * Item-10: Remove arranged user from seat map.
 * Item-11: Save changes on seat map.
-* Item-12: Reject all unsaved change on seat map.
+* Item-12: Discard all unsaved change on seat map.
 * Item-13: Delete seat map.
 
 ### <a name="operations">Operations</a>
+* When admin click on `Edit seat map` button or after create seat map, admin will be directed to this page.
+* Item-2: When admin drag a user from item-2 and drop to item-7, that user will be disappeared from item-2 and appear on item 7.
+* Item-3: When admin typing some text in the item-3, users in item-2 will be filtered to users have the name matched with the keyword excluding arranged users.
+* Item-4: When admin toggle item-4, user name under avatar of arranged user will be shown/hidden.
+* Item-5: When admin toggle item-5, user's group information in information box of arranged user will be shown/hidden.
+* Item-6: When user change the value of item-6:
+  * If the value is a number:
+    * If the value in the range of 10-200 size of arranged users's avatar will be set to this number.
+    * Else the value will be set to the 10 if the value smaller than 10 or 200 if the value greater than 200.
+  * If the value is not a number, size of arranged users's avatar will be set to 50 as default.
+* Item-8: When admin hover on item-8, user's information box will be shown. When admin leave the mouse from item-8, user's information box will be hidden.
+* Item-10: When admin click on item-10, arranged user will be removed from item-7 and return back to item-2.
+* Item-11: When admin click on item-11, all changed will be saved and the site will be directed to detail page of that seat map.
+* Item-12: When admin click on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
+* Item-13: When admin click on item-13, a popup of [Delete seat map](#arrange-seat-delete) will appear to confirm that admin really want to delete that seat map.
+  * If admin click on item-1 of popup, the seat map will be delete and the site will be directed to Admin home.
+  * If admin click on item-2 of popup, the popup will be disappeared and admin can continue to arrange the seat map.
 
    
 # <a name="internal">Internal specification</a>
@@ -50,14 +70,19 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 
 ##### <a name="new-table-description">Description</a>
 
-#### <a name="modify-table">Schema - Modifying tables
+#### <a name="modify-table">Schema - Modifying tables</a>
 None
 
-#### <a name="delete-table">Schema - Deleting tables
+#### <a name="delete-table">Schema - Deleting tables</a>
 None
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-
+| Change type   | Parameters        | Value   | Note                      |
+|---------------|-------------------|---------|---------------------------|
+| Add           | _token            | String  | Hidden CSRF token         |
+| Add           | seatmap_id        | String  | Seat map ID               |
+| Add           | seatmap_name      | String  | Seat map name             |
+| Add           | seatmap_image     | URL     | Temporary path of seat map image after uploaded   |
 # <a name="restriction">Restriction</a>
 User need to logged in and has administrator privilege.

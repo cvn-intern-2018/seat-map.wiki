@@ -25,7 +25,7 @@ When user acces the login URL or had an incorrect login attemp, user will be red
 ### <a name="operations">Operations</a>
 * When user access this page by URL:
   * If user has not logged in yet, this page will be shown.
-  * If user has logged in, user will be redirected to [Admin home](Admin-home.md) page.
+  * If user has logged in, user will be redirected to [Admin home](Admin-home) page.
 * Item-4: When user click on, login information will be sent for authentication.
   * If username/email and password matched, user will be redirected to admin home.
   * If username/email and password mismatched, user will be ask to re-check and enter correct login information.

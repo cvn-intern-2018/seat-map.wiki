@@ -32,7 +32,7 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 ### <a name="operations">Operations</a>
 * Item-2: When user click on `Browser` button, a dialog will appear allow user to select an image file from local computer.
 * Item-3: When user click on:
-  * If user has provided all the information, user will be directed to [Arrange seat](Arrange-seat.md) page.
+  * If user has provided all the information, user will be directed to [Arrange seat](Arrange-seat) page.
   * If user has not provide seat map name or image, user will be promted right on that site.
 
 # <a name="internal">Internal specification</a>
@@ -51,10 +51,10 @@ Insert new entry to table seat_map with seatmap_name is provided by user and ID 
 
 Returned ID of this entry will be use as the name of the seat map image user uploaded.
 
-#### <a name="modify-table">Schema - Modifying tables
+#### <a name="modify-table">Schema - Modifying tables</a>
 None
 
-#### <a name="delete-table">Schema - Deleting tables
+#### <a name="delete-table">Schema - Deleting tables</a>
 None
 
 ### <a name="data">Data</a>

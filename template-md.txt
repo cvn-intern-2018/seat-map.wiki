@@ -35,10 +35,10 @@
 * Delete
 ##### <a name="new-table-description">Description</a>
 
-#### <a name="modify-table">Schema - Modifying tables
+#### <a name="modify-table">Schema - Modifying tables</a>
 None
 
-#### <a name="delete-table">Schema - Deleting tables
+#### <a name="delete-table">Schema - Deleting tables</a>
 None
 ### <a name="schema">Schema</a>
 None
