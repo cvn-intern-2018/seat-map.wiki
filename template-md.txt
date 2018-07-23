@@ -1,0 +1,49 @@
+* [Specification](#specification)
+  * [Page Name](#page-name)
+  * [Summary](#summary)
+    * [Item descriptions](item-descriptions)
+    * [Operations](operations)
+* [Internal specification](#internal)
+  * [Schema, data](#schema-data)
+    * [Schema](#schema)
+      * [Schema - New tables](#new-table)
+        * [Operations on this table](#new-table-operations)
+        * [Description](#new-table-description)
+      * [Schema - Modifying tables](#modify-table)
+        * [Description](#modify-table-description)
+      * [Schema - Deleting tables](#delete-table)
+    * [Data](#data)
+  * [Parameters of request](#param)
+    * [List](#list)
+* [Restriction](#restriction)
+
+# <a name="specification">Specification</a>
+## <a name="page-name">Page name</a>
+
+## <a name="summary">Summary</a>
+### <a name="item-descriptions">Item descriptions</a>
+
+### <a name="operations">Operations</a>
+
+# <a name="internal">Internal specification</a>
+## <a name="schema-data">Schema, data</a>
+### <a name="schema">Schema</a>
+#### <a name="new-table">Schema - New tables</a>
+##### <a name="new-table-operations">Operations on this table</a>
+* Insert
+* Update
+* Delete
+##### <a name="new-table-description">Description</a>
+
+#### <a name="modify-table">Schema - Modifying tables
+None
+
+#### <a name="delete-table">Schema - Deleting tables
+None
+### <a name="schema">Schema</a>
+None
+
+## <a name="param">Parameters of request:</a>
+### <a name="list">List</a>
+
+# <a name="restriction">Restriction</a>

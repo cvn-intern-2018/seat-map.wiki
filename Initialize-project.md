@@ -77,8 +77,11 @@ php artisan serve
 # Seeding data 
 To set some test data for the project, first make sure there no data in your database (empty tables only). Then open terminal at the root of the project and type:
 ```
+composer dump-autoload
 php artisan db:seed 
 ```
+Command `composer dump-autoload` is needed for the first time after you clone/pull source from git.
+
 You can preview your seeding data at `database/seeds`.
 You can also create your seeding data by command
 ```
