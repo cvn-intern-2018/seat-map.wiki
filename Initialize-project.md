@@ -81,8 +81,8 @@ php artisan db:seed
 ```
 You can preview your seeding data at `database/seeds`.
 Default Admin:
-- Username: Admin
-- Password: 123456
+- Username: "Admin".
+- Password: "123456".
 You can also create your seeding data by command
 ```
 php artisan make:seeder YourSeederName
