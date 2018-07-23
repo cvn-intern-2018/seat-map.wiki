@@ -83,6 +83,9 @@ php artisan db:seed
 Command `composer dump-autoload` is needed for the first time after you clone/pull source from git.
 
 You can preview your seeding data at `database/seeds`.
+Default Admin:
+- Username: "Admin".
+- Password: "123456".
 You can also create your seeding data by command
 ```
 php artisan make:seeder YourSeederName
