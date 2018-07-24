@@ -1,4 +1,4 @@
-* [Home](#https://github.com/cvn-intern-2018/seat-map/wiki)
+* [Home](https://github.com/cvn-intern-2018/seat-map/wiki)
   * [Class diagram](#class-diagram)
   * [Tables](#Tables)
     * [seat_map](#table-seat-map)
