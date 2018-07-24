@@ -85,7 +85,7 @@ This feature interact with `seat_map` table.
 none
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-- action /home
+- GET /home
   
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
