@@ -87,3 +87,19 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       <td>name of a group</td>
     </tr>
   </table>
+# Checklist
+## User search
+* Success
+  * valid input [a-z, A-Z, 0-9]
+* Fail
+  * Contain special characters
+  * Try to make a SQL injection attack
+  * Try to make a XSS attack
+## Change the name of groups
+* Success
+  * Contain at least one letter
+* Fail
+  * leave the input blank
+  * Contain special characters
+  * the same name with another one
+  * Try to make a SQL injection attack 
