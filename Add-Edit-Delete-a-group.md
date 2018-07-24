@@ -3,11 +3,14 @@
   * [Summary](#summary)
     * [Item descriptions](#itemdescriptions)
     * [Operations](#operations)
-* [Internal specification](#)
-# Specification <a name="specification"></a>
-## Add/Edit/Delete a group <a name="aed"></a>
+* [Internal specification](#internalspecification)
+  * [Scheme, data](#schemedata)
+  * [Parameters of request](#parametersofrequest)
+    * [List](#list)
+# <a name="specification">Specification</a>
+## <a name="aed">Add/Edit/Delete a group</a>
 ![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/24/Captureb7b48.png)
-##  Summary <a name="summary"></a>
+## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
 * Item-1: "Groups" link
@@ -21,14 +24,17 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-9: "Group name" label
 * Item-10: Search tool
 * Item-11: Display all groups
-> Operations <a name="operations"></a>
-* Item-2: When there are too many items, there will be a scroll bar to help users scroll up and down 
-* Item-3: When there are too many items, there will be a scroll bar to help users scroll up and down  
+> <a name="operations">Operations</a>
+* Item-1: When you have the mouse pointer over it, the link changes to red
+* Item-2: When there are too many items, there will be a scroll bar to help you scroll up and down 
+* Item-3: When there are too many items, there will be a scroll bar to help you scroll up and down  
 * Item-4: When you click on Item-4, members displayed and chosen on Item-2 will be transferred into Item-3 
 * Item-5: When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2
-* Item-6: When you click hover the mouse pointer over Item-7:
-  * the color background changes
-  * the size increases 
+* Item-6: 
+  * When you click hover the mouse pointer over Item-6:
+    * the color background changes
+    * the size increases 
+  * When you click on it, a message should appear to confirm your action
 * Item-7: When you click hover the mouse pointer over Item-7:
   * the color background changes
   * the size increases
@@ -39,8 +45,43 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   * When you hover the mouse pointer over Item-8:
     * the color background changes
     * the size increases
+* Item-9: The initial name is "New group"
 * Item-10:
   * Search for desired users by typing any keywords
   * the result will be displayed on Item-3
+  * Valid input: [a-z, A-Z, 0-9]
 * Item-11: 
-  * When there are too many items, there will be a scroll bar to help you scroll up and down    
+  * When there are too many items, there will be a scroll bar to help you scroll up and down
+## <a name="internalspecification">Internal specification</a>
+### <a name="schemedata">Scheme, data</a>
+> Operations on table "user_group"
+* Delete <table>
+    <th>DELETE FROM user_group WHERE id = user_group_id</th>
+  </table>
+* Add <table>
+    <th> INSERT INTO user_group (name, id)
+         VALUES ("NEW GROUP")</th>
+  </table> 
+* Update <table>
+    <th>Update user_group SET name = user_group_name WHERE id = user_group_id</th>
+  </table>  
+###  <a name="parametersofrequest">Parameters of request</a>
+> <a name="list">List</a>
+  <table>
+    <th>Change type</th>
+    <th>Parameters</th>
+    <th>Value</th>
+    <th>Note</th>
+    <tr>
+      <td>Delete</td>
+      <td>user_group_id</td>
+      <td>string</td>
+      <td>id of a group</td>
+    </tr>
+    <tr>
+      <td>Update</td>
+      <td>user_group_name</td>
+      <td>string</td>
+      <td>name of a group</td>
+    </tr>
+  </table>
