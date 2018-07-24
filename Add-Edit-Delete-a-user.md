@@ -81,5 +81,6 @@ Admin can add a new user, delete or change information of existing users by clic
       <td>name of a user</td>
     </tr>
   </table>
+  
 # Checklist
 ## 
