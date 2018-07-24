@@ -87,6 +87,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       <td>name of a group</td>
     </tr>
   </table>
+  
 # Checklist
 ## User search
 * Success

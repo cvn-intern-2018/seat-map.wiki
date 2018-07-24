@@ -39,10 +39,13 @@ Admin can add a new user, delete or change information of existing users by clic
   * When you hover the mouse pointer over it, the background color changes to red
   * valid input for information: [a-z, A-Z, 0-9]
   * if there are any special characters, a message should be displayed to remind you of the rules
+* Item-8:
+  * When you hover the mouse pointer over it, the background color changes to red
 * Item-9:
   * Administrators will come first, then members
   * When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-10: 
+* Item-10:
+  * When you hover the mouse pointer over it, the background color changes to red
   * you can not delete an admin
   * a message should be displayed to confirm your action
 # <a name="internalspecification">Internal specification</a>
@@ -78,3 +81,5 @@ Admin can add a new user, delete or change information of existing users by clic
       <td>name of a user</td>
     </tr>
   </table>
+# Checklist
+## 
