@@ -78,9 +78,9 @@
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>
 ### <a name="schema">Schema</a>
-This feature interact with `seat_map` table.
+none
 #### <a name="new-table-description">Description</a>
-- Delete the seat map when the admin user click ``Delete`` button.
+none
 ### Data
 none
 ## <a name="param">Parameters of request:</a>
