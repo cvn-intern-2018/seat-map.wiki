@@ -22,7 +22,7 @@
 ![alt text](https://i.imgur.com/Gnjjkln.png "Guest - Homeview")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat map detail.
-- Admin user can see that seat map detail, edit, delete this seat map.
+- Admin user can see the seat map detail, edit or delete this seat map.
 ### <a name="item-descriptions">Item descriptions</a>
 - Item 1: 
     - Name of the seat map.
