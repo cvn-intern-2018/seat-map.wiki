@@ -58,8 +58,8 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 * Item-11: When admin click on item-11, all changed will be saved and the site will be directed to detail page of that seat map.
 * Item-12: When admin click on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
 * Item-13: When admin click on item-13, a popup of [Delete seat map](#arrange-seat-delete) will appear to confirm that admin really want to delete that seat map.
-  * If admin click on item-1 of popup, the seat map will be delete and the site will be directed to Admin home.
-  * If admin click on item-2 of popup, the popup will be disappeared and admin can continue to arrange the seat map.
+  * If admin click on item-1 of the popup, the seat map will be delete and the site will be directed to Admin home.
+  * If admin click on item-2 of the popup, the popup will be disappeared and admin can continue to arrange the seat map.
 
    
 # <a name="internal">Internal specification</a>
@@ -67,8 +67,22 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 ### <a name="schema">Schema</a>
 #### <a name="new-table">Schema - New tables</a>
 ##### <a name="new-table-operations">Operations on this table</a>
+* Update
+
+| seat_map |
+|----------|
+| UPDATE seat_map SET name = seatmap_name, setting = seat_info WHERE id = seatmap_id |
+
+* Delete
+
+| seat_map |
+|----------|
+| DELETE FROM seat_map WHERE id = seatmap_id |
 
 ##### <a name="new-table-description">Description</a>
+* Update option settings and information about user arrangement of seat map when user press save button.
+* Delete the seat map after user confirm to delete the seat map.
+
 
 #### <a name="modify-table">Schema - Modifying tables</a>
 None
@@ -78,11 +92,12 @@ None
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-| Change type   | Parameters        | Value   | Note                      |
-|---------------|-------------------|---------|---------------------------|
-| Add           | _token            | String  | Hidden CSRF token         |
-| Add           | seatmap_id        | String  | Seat map ID               |
-| Add           | seatmap_name      | String  | Seat map name             |
-| Add           | seatmap_image     | URL     | Temporary path of seat map image after uploaded   |
+| Change type | Parameters    | Value   | Note              |
+|-------------|---------------|---------|-------------------|
+| Add         | _token        | String  | Hidden CSRF token |
+| Add         | seatmap_id    | String  | Seat map ID       |
+| Add         | seatmap_name  | String  | Seat map name     |
+| Add         | seat_info     | String  | Information about setting and user seat in JSON format |
+
 # <a name="restriction">Restriction</a>
 User need to logged in and has administrator privilege.
