@@ -17,6 +17,7 @@
   * [Parameters of request](#param)
     * [List](#list)
 * [Restriction](#restriction)
+* [Checklist](#checklist)
 
 # <a name="specification">Specification</a>
 ## <a name="arrange-seat">Arrange seat</a>
@@ -95,3 +96,5 @@ This feature require `seat_map` table.
 
 # <a name="restriction">Restriction</a>
 User need to logged in and has administrator privilege.
+# <a name="checklist">Checklist</a>
+View checklist at [Checklist arrange seat](_checklist-arrange-seat)

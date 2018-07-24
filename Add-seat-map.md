@@ -16,6 +16,7 @@
   * [Parameters of request](#param)
     * [List](#list)
 * [Restriction](#restriction)
+* [Checklist](#checklist)
 
 # <a name="specification">Specification</a>
 ## <a name="add-seat-map">Add seat map</a>
@@ -63,3 +64,6 @@ Returned ID of this entry will be use as the name of the seat map image user upl
 
 # <a name="restriction">Restriction</a>
 User need to logged in and has administrator privilege.
+
+# <a name="checklist">Checklist</a>
+View checklist at [Checklist add seat map](_checklist-add-seat-map)
