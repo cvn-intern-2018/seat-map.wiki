@@ -23,7 +23,7 @@
 ## <a name="arrange-seat">Arrange seat</a>
 ![Arrange seat](https://imgur.com/V7OlsM8.jpg)
 ## <a name="arrange-seat-delete">Arrange seat - Delete seat map</a>
-![Arrange seat - Delete seat map](https://imgur.com/wxJ38Nm.jpg)
+![Arrange seat - Delete seat map](https://imgur.com/yS0coT7.jpg)
 
 ## <a name="summary">Summary</a>
 When admin user click on `Add seat map` button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
