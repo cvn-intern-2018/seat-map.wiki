@@ -22,6 +22,7 @@
 ![alt text](https://i.imgur.com/B6xrwGV.png "Guest - Homeview")
 ### <a name="summary">Summary</a>
 - Guest users can see the Seat maps list.
+- Admin user can see the seat maps list, add, delete or edit each seat maps.
 ### <a name="item-descriptions">Item descriptions</a>
 - Item 1: 
     - Search box for seat maps.
