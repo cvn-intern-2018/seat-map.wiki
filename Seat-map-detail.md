@@ -59,7 +59,8 @@
     - The seat maps will only display users who are in that group.
 - When Item 8 is clicked:
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
-    - If they choose "Yes", that seat map will be deleted, then the page will redirect to the home view.
+![Arrange seat - Delete seat map](https://imgur.com/yS0coT7.jpg)
+    - If they choose "Delete", that seat map will be deleted, then the page will redirect to the home view.
 - When Item 9 is clicked: 
     - Admin will be redirected to the "Edit seat map" page.
 
@@ -69,3 +70,22 @@
 | Guest users     | :x: | :x: | :x: |:x:|
 | Admin      | :white_check_mark:      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
 
+
+# <a name="internal">Internal specification</a>
+## <a name="schema-data">Schema, data</a>
+### <a name="schema">Schema</a>
+none
+#### <a name="new-table-description">Description</a>
+none
+### Data
+none
+## <a name="param">Parameters of request:</a>
+### <a name="list">List</a>
+- GET /seatmap/
+  
+| Change type | Parameters    | Value   | Note              |
+|-------------|---------------|---------|-------------------|
+| Add         | seatmap_id    | int  | ID of the seat map which users want to view |
+
+# <a name="restriction">Restriction</a>
+none

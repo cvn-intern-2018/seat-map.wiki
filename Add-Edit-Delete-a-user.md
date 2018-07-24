@@ -11,7 +11,7 @@
 ## <a name="aed">Add/Edit/Delete a user</a>
 ![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/24/Captureef9bd.png)
 ## <a name="summary">Summary</a>
-Admin can add a new user, change information of existing users by clicking on the "Users" link
+Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
 > <a name="itemdescriptions">Item descriptions</a>
 * Item-1: "Users" link
 * Item-2: Change the current avatar
@@ -26,10 +26,28 @@ Admin can add a new user, change information of existing users by clicking on th
 * Item-11: "Name" label
 * Item-12: Display an avatar
 > <a name="operations">Operations</a>
+* Item-1: When you hover the mouse pointer over it, the link changes to red
+* Item-2:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * when you click on it, a file dialog should be displayed for users to choose an image
+  * the avatar will not change if the image is too small
+* Item-3:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * disabled if there is no avatar
+  * when you click on it, a message should be displayed to confirm your action
+* Item-7:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * valid input for information: [a-z, A-Z, 0-9]
+  * if there are any special characters, a message should be displayed to remind you of the rules
+* Item-8:
+  * When you hover the mouse pointer over it, the background color changes to red
 * Item-9:
   * Administrators will come first, then members
   * When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-10: you can not delete an admin
+* Item-10:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * you can not delete an admin
+  * a message should be displayed to confirm your action
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Scheme, data</a>
 > Operations on table "users"
@@ -63,3 +81,11 @@ Admin can add a new user, change information of existing users by clicking on th
       <td>name of a user</td>
     </tr>
   </table>
+  
+# Checklist
+## save information of a user
+* Success
+  * valid input: [a-z, A-Z, 0-9]
+* Fail
+  * Contain special characters
+  * Try to make a SQL injection attack 
