@@ -8,6 +8,7 @@
   * [Parameters of request](#param)
     * [List](#list)
 * [Restriction](#restriction)
+* [Checklist](#checklist)
 
 # <a name="specification">Specification</a>
 ## <a name="login-popup">Login popup</a>
@@ -42,3 +43,6 @@ None
 
 # <a name="restriction">Restriction</a>
 None.
+
+# <a name="checklist">Checklist</a>
+View checklist at [Checklist login page](_checklist-login-page)
