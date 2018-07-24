@@ -7,5 +7,5 @@
     * [Edit a seat map](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat   )
     * [Add a seat map](https://github.com/cvn-intern-2018/seat-map/wiki/Add-seat-map)
     * [Add edit delete groups](https://github.com/cvn-intern-2018/seat-map/wiki/Add-Edit-Delete-a-group)
-* [Intialize](https://github.com/cvn-intern-2018/seat-map/wiki/Initialize-project)
+* [Initialize](https://github.com/cvn-intern-2018/seat-map/wiki/Initialize-project)
 * [Database](https://github.com/cvn-intern-2018/seat-map/wiki/Database)
