@@ -63,10 +63,10 @@
     - The ``prev`` button: it will redirect to the current page number - 1.
     -  The ``next`` button: it will redirect to the current number + 1.
 - When Item 6 is clicked:
-    - A confirmation pop-up will appear and ask users if they truly want to delete that seat map.
+    - A confirmation pop-up will appear and ask admin if they truly want to delete that seat map.
     - If they choose "Yes", that seat map will be deleted, then the page will be reloaded.
 - When Item 7 is clicked: 
-    - Admin will be Redirected to the "Edit seat map" page.
+    - admin will be redirected to the "Edit seat map" page.
  ### <a name="permissions">Permissions</a>
 | Use           | Add seat map  | Delete seat map  | Edit seat map  |
 | :-------------:|:------------:|:----:|:----:|
