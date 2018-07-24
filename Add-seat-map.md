@@ -38,27 +38,19 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>
 ### <a name="schema">Schema</a>
-#### <a name="new-table">Schema - New tables</a>
-##### <a name="new-table-operations">Operations on this table</a>
+This feature require `seat_map` table.
+
+#### <a name="new-table-description">Description</a>
+Insert new entry to table seat_map with seatmap_name is provided by user and ID auto increment.
+
+### <a name="data">Data</a>
+
 * Insert
 
 | seat_map |
 |---|
 | INSERT INTO seat_map (name) VALUES (seatmap_name)|
-
-##### <a name="new-table-description">Description</a>
-Insert new entry to table seat_map with seatmap_name is provided by user and ID auto increment.
-
 Returned ID of this entry will be use as the name of the seat map image user uploaded.
-
-#### <a name="modify-table">Schema - Modifying tables</a>
-None
-
-#### <a name="delete-table">Schema - Deleting tables</a>
-None
-
-### <a name="data">Data</a>
-None
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>

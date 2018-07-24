@@ -29,19 +29,23 @@
 ## <a name="schema-data">Schema, data</a>
 ### <a name="schema">Schema</a>
 #### <a name="new-table">Schema - New tables</a>
-##### <a name="new-table-operations">Operations on this table</a>
-* Insert
-* Update
-* Delete
+This feature will use `table_name` table.
 ##### <a name="new-table-description">Description</a>
+Describe how this feature affect on the table.
 
-#### <a name="modify-table">Schema - Modifying tables</a>
-None
-
-#### <a name="delete-table">Schema - Deleting tables</a>
-None
-### <a name="schema">Schema</a>
-None
+### <a name="data">Data</a>
+* Insert
+```
+/* SQL statement*/
+```
+* Update
+```
+/* SQL statement*/
+```
+* Delete
+```
+/* SQL statement*/
+```
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>

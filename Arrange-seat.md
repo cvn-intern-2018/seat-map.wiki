@@ -65,8 +65,13 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>
 ### <a name="schema">Schema</a>
-#### <a name="new-table">Schema - New tables</a>
-##### <a name="new-table-operations">Operations on this table</a>
+This feature require `seat_map` table.
+
+#### <a name="new-table-description">Description</a>
+* Update option settings and information about user arrangement of seat map when user press save button.
+* Delete the seat map after user confirm to delete the seat map.
+
+### Data
 * Update
 
 | seat_map |
@@ -78,17 +83,6 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 | seat_map |
 |----------|
 | DELETE FROM seat_map WHERE id = seatmap_id |
-
-##### <a name="new-table-description">Description</a>
-* Update option settings and information about user arrangement of seat map when user press save button.
-* Delete the seat map after user confirm to delete the seat map.
-
-
-#### <a name="modify-table">Schema - Modifying tables</a>
-None
-
-#### <a name="delete-table">Schema - Deleting tables</a>
-None
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
