@@ -25,7 +25,6 @@
 - Admin user can see that seat map detail, edit, delete this seat map.
 ### <a name="item-descriptions">Item descriptions</a>
 - Item 1: 
-   
     - Name of the seat map.
 - Item 2:
     - Seat map box.
