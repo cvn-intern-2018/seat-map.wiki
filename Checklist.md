@@ -1,1 +1,1 @@
-* [Add seat map](checklists/_checklist-add-seat-map.md)
+* [Add seat map](checklists/_checklist-add-seat-map)
