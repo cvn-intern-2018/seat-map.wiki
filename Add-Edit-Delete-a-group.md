@@ -98,7 +98,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 # Checklist
 ## User search
 * Success
-  * valid input [a-z, A-Z, 0-9]
+  * valid input: [a-z, A-Z, 0-9]
 * Fail
   * Contain special characters
   * Try to make a SQL injection attack

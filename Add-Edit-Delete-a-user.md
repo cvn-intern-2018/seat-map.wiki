@@ -83,4 +83,9 @@ Admin can add a new user, delete or change information of existing users by clic
   </table>
   
 # Checklist
-## 
+## save information of a user
+* Success
+  * valid input: [a-z, A-Z, 0-9]
+* Fail
+  * Contain special characters
+  * Try to make a SQL injection attack 
