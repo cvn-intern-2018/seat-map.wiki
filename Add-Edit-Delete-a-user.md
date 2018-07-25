@@ -70,7 +70,7 @@ Admin can add a new user, delete or change information of existing users by clic
         <th>int(11), NOT NULL</th>
         <th>varchar(100), COLLATE utf32_vietnamese_ci, DEFAULT NULL</th>
         <th>varchar(255), COLLATE utf32_vietnamese_ci, NOT NULL</th>
-        <th>int(11) DEFAULT '1'</th>
+        <th>int(11), DEFAULT '1'</th>
         <th>varchar(100), COLLATE utf32_vietnamese_ci, DEFAULT NULL</th>
         <th>int(11), NOT NULL, DEFAULT '0'</th>
     </tr>
