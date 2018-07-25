@@ -9,14 +9,14 @@
     * [List](#list) 
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a user</a>
-![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/25/Capturec5ffb.png)
+![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/25/Capture828a1.png)
 ## <a name="summary">Summary</a>
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
 > <a name="itemdescriptions">Item descriptions</a>
 * Item-1: "Users" link
 * Item-2: Add a new user
-* Item-3: "Name" label
-* Item-4: Delete the current user
+* Item-3: Delete the current user
+* Item-4: "Name" label
 * Item-5: Display all users
 * Item-6: Change the current avatar
 * Item-7: Delete the current avatar
@@ -28,12 +28,17 @@ Admin can add a new user, delete or change information of existing users by clic
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red
 * Item-2:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * enter a name(at least one letter) to add a new user
-* Item-4:
+  * When you hover the mouse pointer over the button on the right, its background color changes to red
+  * enter a name(at least one letter) in the text field, then click on the button to add a new user 
+* Item-3:
   * When you hover the mouse pointer over it, the background color changes to red
   * you can not delete an admin
   * a message should be displayed to confirm your action
+* Item-4:
+  * Display the name of a user
+  * When you click on it
+    * the background color changes to green
+    * the information and avatar of the user will be display on Item-8 and Item-9, respectively
 * Item-5:
   * Administrators will come first, then members
   * When there are too many items, there will be a scroll bar to help you scroll up and down
