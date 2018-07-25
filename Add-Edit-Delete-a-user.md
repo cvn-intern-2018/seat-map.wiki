@@ -75,6 +75,7 @@ Admin can add a new user, delete or change information of existing users by clic
         <th>int(11), NOT NULL, DEFAULT '0'</th>
     </tr>
   </table>
+  
 ### Data
 > Operations on table "users"
 * Delete <table>
