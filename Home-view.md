@@ -63,8 +63,10 @@
     - The ``prev`` button: it will redirect to the current page number - 1.
     -  The ``next`` button: it will redirect to the current number + 1.
 - When Item 6 is clicked:
+
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
-    - If they choose "Yes", that seat map will be deleted, then the page will be reloaded.
+![alt text](https://i.imgur.com/knFbroT.png?1 "Delete pop-up")
+    - If they choose ``Delete``, that seat map will be deleted, then the page will be reloaded.
 - When Item 7 is clicked: 
     - admin will be redirected to the "Edit seat map" page.
  ### <a name="permissions">Permissions</a>
@@ -73,3 +75,21 @@
 | Guest users     | :x: | :x: |:x:|
 | Admin      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
 
+# <a name="internal">Internal specification</a>
+## <a name="schema-data">Schema, data</a>
+### <a name="schema">Schema</a>
+none
+#### <a name="new-table-description">Description</a>
+none
+### Data
+none
+## <a name="param">Parameters of request:</a>
+### <a name="list">List</a>
+- GET /home
+  
+| Change type | Parameters    | Value   | Note              |
+|-------------|---------------|---------|-------------------|
+| Add         | search    | String  | Name or keywords of the seat map which users want to search |
+
+# <a name="restriction">Restriction</a>
+none

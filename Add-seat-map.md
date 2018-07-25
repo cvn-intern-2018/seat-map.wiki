@@ -55,6 +55,7 @@ Returned ID of this entry will be use as the name of the seat map image user upl
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
+* Action /seatmap/add
 | Change type   | Parameters        | Value   | Note                      |
 |---------------|-------------------|---------|---------------------------|
 | Add           | _token            | String  | Hidden CSRF token         |

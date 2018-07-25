@@ -87,12 +87,24 @@ This feature require `seat_map` table.
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
+* Action /seatmap/edit/{seatmap_id}
+| Change type | Parameters    | Value   | Note              |
+|-------------|---------------|---------|-------------------|
+| Add         | seatmap_id    | String  | Seat map ID       |
+
+* Action /seatmap/save/{seatmap_id}
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
 | Add         | _token        | String  | Hidden CSRF token |
 | Add         | seatmap_id    | String  | Seat map ID       |
 | Add         | seatmap_name  | String  | Seat map name     |
 | Add         | seat_info     | String  | Information about setting and user seat in JSON format |
+
+* Action /seatmap/delete/{seatmap_id}
+| Change type | Parameters    | Value   | Note              |
+|-------------|---------------|---------|-------------------|
+| Add         | _token        | String  | Hidden CSRF token |
+| Add         | seatmap_id    | String  | Seat map ID       |
 
 # <a name="restriction">Restriction</a>
 User need to logged in and has administrator privilege.
