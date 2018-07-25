@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/25/Capturea1ecf.png)
+![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/25/Capture98e81.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -58,7 +58,6 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-10:
   * Search for desired users by typing any keywords
   * the result will be displayed on Item-3
-  * Valid input: [a-z, A-Z, 0-9]
 * Item-11: 
   * When there are too many items, there will be a scroll bar to help you scroll up and down
 # <a name="internalspecification">Internal specification</a>
