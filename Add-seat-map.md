@@ -51,11 +51,12 @@ Insert new entry to table seat_map with seatmap_name is provided by user and ID 
 | seat_map |
 |---|
 | INSERT INTO seat_map (name) VALUES (seatmap_name)|
-Returned ID of this entry will be use as the name of the seat map image user uploaded.
+Returned ID of this entry will be used as the name of the seat map image user uploaded.
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-* Action /seatmap/add
+* POST /seatmap/add
+
 | Change type   | Parameters        | Value   | Note                      |
 |---------------|-------------------|---------|---------------------------|
 | Add           | _token            | String  | Hidden CSRF token         |
