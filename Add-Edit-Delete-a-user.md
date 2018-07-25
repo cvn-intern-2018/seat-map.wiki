@@ -14,43 +14,45 @@
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
 > <a name="itemdescriptions">Item descriptions</a>
 * Item-1: "Users" link
-* Item-2: Change the current avatar
-* Item-3: Delete the current avatar
-* Item-4: Display personal information of the user
-* Item-5: Unsave changes
-* Item-6: Reset all information
-* Item-7: Save changes
-* Item-8: Add a new user
-* Item-9: Display all users
-* Item-10: Delete the current user 
-* Item-11: "Name" label
-* Item-12: Display an avatar
+* Item-2: Add a new user
+* Item-3: "Name" label
+* Item-4: Delete the current user
+* Item-5: Display all users
+* Item-6: Change the current avatar
+* Item-7: Delete the current avatar
+* Item-8: Display an avatar
+* Item-9: Display personal information of the user
+* Item-10: Reset all information
+* Item-11: Save changes
+* Item-12: Unsave changes
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red
 * Item-2:
   * When you hover the mouse pointer over it, the background color changes to red
-  * when you click on it, a file dialog should be displayed for users to choose an image
-  * the avatar will not change if the image is too small
-* Item-3:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no avatar
-  * when you click on it, a message should be displayed to confirm your action
+  * enter a name(at least one letter) to add a new user
 * Item-4:
-  * allow you to change the information of a field after clicking on it
-  * invalid input: contain special characters
-  * email format: ex: john@gmail.com
-* Item-7:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * if there are any special characters, a message should be displayed to remind you of the rules
-* Item-8:
-  * When you hover the mouse pointer over it, the background color changes to red
-* Item-9:
-  * Administrators will come first, then members
-  * When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-10:
   * When you hover the mouse pointer over it, the background color changes to red
   * you can not delete an admin
   * a message should be displayed to confirm your action
+* Item-5:
+  * Administrators will come first, then members
+  * When there are too many items, there will be a scroll bar to help you scroll up and down
+* Item-6:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * when you click on it, a file dialog should be displayed for you to choose an image
+  * the avatar will not change if the image is too small
+* Item-7:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * disabled if there is no avatar
+  * when you click on it, a message should be displayed to confirm your action
+* Item-9:
+  * allow you to change the information of the fields after clicking on it
+  * invalid input: contain special characters
+  * email format: ex: john@gmail.com
+
+
+
+
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
