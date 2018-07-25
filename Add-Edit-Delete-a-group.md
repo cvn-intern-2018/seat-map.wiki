@@ -84,7 +84,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   </table>
 * Add <table>
     <th> INSERT INTO user_group (name)
-         VALUES ("NEW GROUP")</th>
+         VALUES (user_group_name)</th>
   </table> 
 * Update <table>
     <th>Update user_group SET name = user_group_name WHERE id = user_group_id</th>
