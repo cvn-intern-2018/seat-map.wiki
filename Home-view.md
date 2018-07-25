@@ -19,37 +19,49 @@
 * [Restriction](#restriction)
 # <a name="specification">Specification</a>
 ## <a name="home-view">Home view</a>
-![alt text](https://i.imgur.com/B6xrwGV.png "Guest - Homeview")
+![alt text](https://i.imgur.com/9fUOOdk.png "Guest - Homeview")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat maps list.
 - Admin user can see the seat maps list, add, delete or edit each seat map.
 ### <a name="item-descriptions">Item descriptions</a>
 - Item 1: 
     - Search box for seat maps.
-    - The default value is Null.
-    - Input value: Seat map's name or keywords (a-z, A-Z, 1-9).
-- Item 2:
-    - Seat maps page, each page includes at least 1 and at most 8 seat maps.
-    - Seat maps are sorted by date created (descending).
-- Item 3: 
-    - Seat map.
-    - Each seat map includes its name and minimap.
-- Item 4: 
-    - Page navigation.
-    - The default page is page 1.
-    - Users are unavailable to click the ``prev`` button if they are on page 1.
-    - Users are unavailable to click the ``next`` button if they are on the last page.
-- Item 5:
+    - The default value is Null and the placeholder is "Name or keywords".
+    - Input value: Seat map's name or keywords
+      - valid format: utf-8 unicode characters
+- Item 2: 
+    - Search button.
+- Item 3:
     - ``New map`` button.
-    - Only admin can see this button.
+    - Only the admin user can see this button.
+- Item 4: 
+    - Seat map.
+    - Each seat map includes the item 6, 7, 8, 9.
+- Item 5:
+    - Seat maps list box.
+    - Each box includes 8 seat maps except the box on the last page ( it can have minimize is 1 and maximum is 8).
+    - Seat maps box is sorted by date created (descending from left to right and from up to down ) 
 - Item 6: 
     - ``Remove seat map`` button.
     - Only admin can see this button.
-    - It's only shown when the seat map is on hover.
+    - It's only shown when the seat map is on hover. 
 - Item 7: 
     - ``Edit seat map`` button.
     - Only admin can see this button.
     - It's only shown when the seat map is on hover.
+- Item 8: 
+  - Name of the seat map.
+- Item 9
+  - The default map of the seat map.
+- Item 10:
+  - ``Previous page`` button.
+- Item 11:
+  - Page button.
+  - The button of the current page's background is black, orthers is grey.
+- Item 12:
+  - ``Next page`` button.
+
+
  ### <a name="operations">Operations</a>
 
 - When item 1 is submitted (press ``Enter`` or click the ``search`` button):
