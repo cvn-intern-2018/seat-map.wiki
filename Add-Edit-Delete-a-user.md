@@ -9,7 +9,7 @@
     * [List](#list) 
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a user</a>
-![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/25/Capture.png)
+![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/25/Capturef5d90.png)
 ## <a name="summary">Summary</a>
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
 > <a name="itemdescriptions">Item descriptions</a>
@@ -35,9 +35,12 @@ Admin can add a new user, delete or change information of existing users by clic
   * When you hover the mouse pointer over it, the background color changes to red
   * disabled if there is no avatar
   * when you click on it, a message should be displayed to confirm your action
+* Item-4:
+  * allow you to change the information of a field after clicking on it
+  * invalid input: contain special characters
+  * email format: ex: john@gmail.com
 * Item-7:
   * When you hover the mouse pointer over it, the background color changes to red
-  * valid input for information: [a-z, A-Z, 0-9]
   * if there are any special characters, a message should be displayed to remind you of the rules
 * Item-8:
   * When you hover the mouse pointer over it, the background color changes to red
@@ -49,13 +52,15 @@ Admin can add a new user, delete or change information of existing users by clic
   * you can not delete an admin
   * a message should be displayed to confirm your action
 # <a name="internalspecification">Internal specification</a>
-## <a name="schemedata">Scheme, data</a>
+## <a name="schemedata">Schema, data</a>
+### Schema
+### data
 > Operations on table "users"
 * Delete <table>
     <th>DELETE FROM users WHERE id = user_id</th>
   </table>
 * Add <table>
-    <th> INSERT INTO users (name, id)
+    <th> INSERT INTO users (name)
          VALUES ("NEW USER")</th>
   </table> 
 * Update <table>
@@ -85,7 +90,8 @@ Admin can add a new user, delete or change information of existing users by clic
 # Checklist
 ## save information of a user
 * Success
-  * valid input: [a-z, A-Z, 0-9]
+  * valid input
+  * match the requested email format
 * Fail
   * Contain special characters
   * Try to make a SQL injection attack 
