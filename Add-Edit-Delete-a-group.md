@@ -65,7 +65,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "user_group" table
-Delete <table>
+<table>
     <tr>
         <th>field</th>
         <th>name</th>
@@ -78,7 +78,8 @@ Delete <table>
     </tr>
   </table>
   
-> Operations on table "user_group"
+### Data
+> Operations on "user_group" table
 * Delete <table>
     <th>DELETE FROM user_group WHERE id = user_group_id</th>
   </table>
