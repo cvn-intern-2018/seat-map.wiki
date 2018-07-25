@@ -83,7 +83,7 @@ Admin can add a new user, delete or change information of existing users by clic
   </table>
 * Add <table>
     <th> INSERT INTO users (name)
-         VALUES ("NEW USER")</th>
+         VALUES (user_name)</th>
   </table> 
 * Update <table>
     <th>Update users SET name = user_name WHERE id = user_id</th>
@@ -110,7 +110,7 @@ Admin can add a new user, delete or change information of existing users by clic
   </table>
   
 # Checklist
-## save information of a user
+## Save information of a user
 * Success
   * valid input
   * match the requested email format
