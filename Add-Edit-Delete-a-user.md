@@ -69,13 +69,13 @@ Admin can add a new user, delete or change information of existing users by clic
     <th>Value</th>
     <th>Note</th>
     <tr>
-      <td>Delete</td>
+      <td>Add</td>
       <td>user_id</td>
       <td>string</td>
       <td>id of a user</td>
     </tr>
     <tr>
-      <td>Update</td>
+      <td>Add</td>
       <td>user_name</td>
       <td>string</td>
       <td>name of a user</td>

@@ -82,13 +82,13 @@ Admin can add, edit or delete the name and members of a group by clicking on the
     <th>Value</th>
     <th>Note</th>
     <tr>
-      <td>Delete</td>
+      <td>Add</td>
       <td>user_group_id</td>
       <td>string</td>
       <td>id of a group</td>
     </tr>
     <tr>
-      <td>Update</td>
+      <td>Add</td>
       <td>user_group_name</td>
       <td>string</td>
       <td>name of a group</td>
