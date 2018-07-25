@@ -4,12 +4,12 @@
     * [Item descriptions](#itemdescriptions)
     * [Operations](#operations)
 * [Internal specification](#internalspecification)
-  * [Scheme, data](#schemedata)
+  * [Schema, data](#schemedata)
   * [Parameters of request](#parametersofrequest)
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/24/Captureb7b48.png)
+![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/25/Capturea1ecf.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -37,7 +37,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-5:
   * When you hover the mouse pointer over it, the background color changes to red
   * disabled if there is no members displayed on Item-3
-  * When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2
+  * When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2.
 * Item-6: 
   * When you hover the mouse pointer over Item-6:
     * the color background changes
@@ -62,13 +62,28 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-11: 
   * When there are too many items, there will be a scroll bar to help you scroll up and down
 # <a name="internalspecification">Internal specification</a>
-## <a name="schemedata">Scheme, data</a>
+## <a name="schemedata">Schema, data</a>
+### Schema
+> "user_group" table
+Delete <table>
+    <tr>
+        <th>field</th>
+        <th>name</th>
+        <th>id</th>
+    </tr>
+    <tr>
+        <th>Restriction</th>
+        <th>varchar(100), COLLATE utf32_vietnamese_ci, NOT NULL</th>
+        <th>int(11), NOT NULL</th>
+    </tr>
+  </table>
+  
 > Operations on table "user_group"
 * Delete <table>
     <th>DELETE FROM user_group WHERE id = user_group_id</th>
   </table>
 * Add <table>
-    <th> INSERT INTO user_group (name, id)
+    <th> INSERT INTO user_group (name)
          VALUES ("NEW GROUP")</th>
   </table> 
 * Update <table>

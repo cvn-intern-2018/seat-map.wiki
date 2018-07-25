@@ -54,7 +54,8 @@ Admin can add a new user, delete or change information of existing users by clic
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
-### data
+
+### Data
 > Operations on table "users"
 * Delete <table>
     <th>DELETE FROM users WHERE id = user_id</th>
