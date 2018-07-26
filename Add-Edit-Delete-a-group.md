@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/25/Capture98e81.png)
+![Add/Edit/Delete a group](http://sv1.upsieutoc.com/2018/07/26/Capturebfcc19ddfdb68581.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
