@@ -101,4 +101,4 @@ ALTER TABLE `user_seat`
   ADD CONSTRAINT `user_id_users_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE;
 ```
  #### Description
-none
+ When you delete a user or a seat map, all of its user_seat will be deleted too.
