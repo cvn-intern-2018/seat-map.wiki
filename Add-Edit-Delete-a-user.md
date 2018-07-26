@@ -62,26 +62,7 @@ Admin can add a new user, delete or change information of existing users by clic
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "users" table
-<table>
-    <tr>
-        <th>field</th>
-        <th>id</th>
-        <th>name</th>
-        <th>password</th>
-        <th>group_id</th>
-        <th>email</th>
-        <th>permission</th>
-    </tr>
-    <tr>
-        <th>Restriction</th>
-        <th>int(11), NOT NULL</th>
-        <th>varchar(100), COLLATE utf32_vietnamese_ci, DEFAULT NULL</th>
-        <th>varchar(255), COLLATE utf32_vietnamese_ci, NOT NULL</th>
-        <th>int(11), DEFAULT '1'</th>
-        <th>varchar(100), COLLATE utf32_vietnamese_ci, DEFAULT NULL</th>
-        <th>int(11), NOT NULL, DEFAULT '0'</th>
-    </tr>
-  </table>
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for further information
   
 ### Data
 > Operations on table "users"
