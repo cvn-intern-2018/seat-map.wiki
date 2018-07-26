@@ -13,59 +13,58 @@
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
-* Item-1: "Groups" link
-* Item-2: Add a new group
-* Item-3: "Group name" label
-* Item-4: Delete a group 
-* Item-5: Change the name of the group
-* Item-6: Display all groups
-* Item-7: Display all members of a group
-* Item-8: Remove users
-* Item-9: Add users
-* Item-10: Search tool
-* Item-11: Display members not belonging to the chosen group
+* Item-1: "Groups" link.
+* Item-2: Add a new group.
+* Item-3: "Group name" label.
+* Item-4: Delete a group.
+* Item-5: Change the name of the group.
+* Item-6: Display all groups.
+* Item-7: Display all members of a group.
+* Item-8: Remove users.
+* Item-9: Add users.
+* Item-10: Search tool.
+* Item-11: Display members not belonging to the chosen group.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red
+* Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2: 
   * Steps to create a new group:
-    * enter a name in the text field
-    * rules of the name
-      * contain at least one letter
-      * do not contain special characters
-    * click on the button on the right
-    * a message should be displayed to confirm your action
-    * 
-  * When you hover the mouse pointer over the button:
-    * the color background changes
-    * the size increases
+    * Enter a name in the text field.
+    * Rules of the name.
+      * Contain at least one letter.
+      * Do not contain special characters.
+    * Click on the button on the right.
+    * A message should be displayed to confirm your action.
+  * When you hover the mouse pointer over the button
+    * The color background changes.
+    * The size increases.
 * Item-4: 
-  * When you hover the mouse pointer over it:
-    * the color background changes
-    * the size increases 
-  * When you click on it, a message should appear to confirm your action
+  * When you hover the mouse pointer over it
+    * The color background changes.
+    * The size increases. 
+  * When you click on it, a message should appear to confirm your action.
 * Item-5: 
-  * When you hover the mouse pointer over it:
-    * the color background changes
-    * the size increases
+  * When you hover the mouse pointer over it
+    * The color background changes.
+    * The size increases.
   * When you click on it, a message should be displayed to alert if its name is the same with another one
-  * rules of the name
-    * contain at least one letter
-    * do not contain special characters
-* Item-6: When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down 
+  * Rules of the name
+    * Contain at least one letter.
+    * Do not contain special characters.
+* Item-6: When there are too many items, there will be a scroll bar to help you scroll up and down.
+* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down.
 * Item-8: 
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-7
-  * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11
+  * When you hover the mouse pointer over it, the background color changes to red.
+  * Disabled if there is no members displayed on Item-7.
+  * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11.
 * Item-9:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-11
-  * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7
-  * a message should be displayed to confirm your action in case there are any members belonging to other groups
-* Item-10: you can type any keywords to filter the list displayed on Item-11
+  * When you hover the mouse pointer over it, the background color changes to red.
+  * Disabled if there is no members displayed on Item-11.
+  * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7.
+  * A message should be displayed to confirm your action in case there are any members belonging to other groups.
+* Item-10: You can type any keywords to filter the list displayed on Item-11.
 * Item-11:
-  * The initial list includes all the members not belonging to the chosen group   
-  * When there are too many items, there will be a scroll bar to help you scroll up and down
+  * The initial list includes all the members not belonging to the chosen group.   
+  * When there are too many items, there will be a scroll bar to help you scroll up and down.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
@@ -107,16 +106,16 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 # Checklist
 ## User search
 * Success
-  * valid input
+  * Valid input.
 * Fail
-  * Contain special characters
-  * Try to make a SQL injection attack
-  * Try to make a XSS attack
+  * Contain special characters.
+  * Try to make a SQL injection attack.
+  * Try to make a XSS attack.
 ## Change the name of groups
 * Success
-  * Contain at least one letter
+  * Contain at least one letter.
 * Fail
-  * leave the input blank
-  * Contain special characters
-  * the same name with another one
-  * Try to make a SQL injection attack 
+  * Leave the input blank.
+  * Contain special characters.
+  * The same name with another one.
+  * Try to make a SQL injection attack.
