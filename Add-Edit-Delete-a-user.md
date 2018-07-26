@@ -78,7 +78,7 @@ Admin can add a new user, delete or change information of existing users by clic
          VALUES (user_name)</th>
   </table> 
 * Update <table>
-    <th>Update users SET name = user_name WHERE id = user_id</th>
+    <th>Update users SET name = user_name, phone = user_phonenumber, email = email, user_group_id = group_id WHERE id = user_id</th>
   </table>  
 ## <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
