@@ -38,7 +38,7 @@ Admin can add a new user, delete or change information of existing users by clic
   * Display the name of a user.
   * When you click on it
     * The background color changes to green.
-    * The information and avatar of the user will be display on Item-8 and Item-9, respectively.
+    * The information and avatar of the user will be displayed on Item-8 and Item-9, respectively.
 * Item-5:
   * Administrators will come first, then members.
   * When there are too many items, there will be a scroll bar to help you scroll up and down.
