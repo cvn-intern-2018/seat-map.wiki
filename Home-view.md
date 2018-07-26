@@ -28,7 +28,7 @@
     - Search box for seat maps.
     - The default value is Null and the placeholder is "Name or keywords".
     - Input value: Seat map's name or keywords
-      - valid format: utf-8 unicode characters
+      - valid format: utf-8 Unicode characters
 - Item 2: 
     - Search button.
 - Item 3:
@@ -39,7 +39,7 @@
     - Each seat map includes the item 6, 7, 8, 9.
 - Item 5:
     - Seat maps list box.
-    - Each box includes 8 seat maps except the box on the last page ( it can have minimize is 1 and maximum is 8).
+    - Each box includes 8 seat maps except the box on the last page ( minimum is 1 and maximum is 8).
     - Seat maps box is sorted by date created (descending from left to right and from up to down ) 
 - Item 6: 
     - ``Remove seat map`` button.
@@ -55,32 +55,36 @@
   - The default map of the seat map.
 - Item 10:
   - ``Previous page`` button.
+  - If the current page number is "1", this button cant be clicked.
 - Item 11:
   - Page button.
-  - The button of the current page's background is black, orthers is grey.
+  - The button of the current page's background is black, others are grey.
 - Item 12:
   - ``Next page`` button.
+    - If the current page number is the last page number, this button can't be clicked.
 
 
  ### <a name="operations">Operations</a>
 
-- When item 1 is submitted (press ``Enter`` or click the ``search`` button):
+- When item 1 is submitted (press ``Enter``) or when users click on item 2:
     - The seat maps list will only display seat maps which have those keywords in its name.
-- When Item 3 is clicked:
-    - Users (include admin) will be redirected to its detail page.
-- When Item 5 is clicked: 
-    - Admin will be redirected to the "Add seat map" page.
-- Item 4: When users click on
-    - The ``page number`` buttons: it will redirect to that page number.
-    - The ``prev`` button: it will redirect to the current page number - 1.
-    -  The ``next`` button: it will redirect to the current number + 1.
-- When Item 6 is clicked:
+- When Item 3 is clicked: 
+    - The admin user will be redirected to [the "Add seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Add-seat-map).
+- When item 4 is clicked: 
+    - Users will be redirected to [the "Seat map detail" page](https://github.com/cvn-intern-2018/seat-map/wiki/Seat-map-detail) of that seat map.
 
+- When Item 6 is clicked:
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
 ![alt text](https://i.imgur.com/knFbroT.png?1 "Delete pop-up")
     - If they choose ``Delete``, that seat map will be deleted, then the page will be reloaded.
 - When Item 7 is clicked: 
-    - admin will be redirected to the "Edit seat map" page.
+    - admin will be redirected to [the "Edit seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat) of that seat map.
+- When Item 10 is clicked: 
+    - Users will be redirected to the current page number -1.
+- When Item 11 is clicked: 
+    - Users will be redirected to that page number.
+- When Item 12 is clicked: 
+    - Users will be redirected to the current page number +1.
  ### <a name="permissions">Permissions</a>
 | Use           | Add seat map  | Delete seat map  | Edit seat map  |
 | :-------------:|:------------:|:----:|:----:|
@@ -97,11 +101,12 @@ none
 none
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-- GET /home
+- GET /home/
   
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
 | Add         | search    | String  | Name or keywords of the seat map which users want to search |
+| Add         | page    | Int  | Page number |
 
 # <a name="restriction">Restriction</a>
 none
