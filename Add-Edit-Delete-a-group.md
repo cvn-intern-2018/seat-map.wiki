@@ -14,52 +14,52 @@
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
 * Item-1: "Groups" link
-* Item-2: Display all members after clicking on a group
-* Item-3: Display members not belonging to the group
-* Item-4: Remove users
-* Item-5: Add users
-* Item-6: Delete a group 
-* Item-7: Change the name of the group
-* Item-8: Add a new group
-* Item-9: "Group name" label
+* Item-2: Add a new group
+* Item-3: "Group name" label
+* Item-4: Delete a group 
+* Item-5: Change the name of the group
+* Item-6: Display all groups
+* Item-7: Display all members of a group
+* Item-8: Remove users
+* Item-9: Add users
 * Item-10: Search tool
-* Item-11: Display all groups
+* Item-11: Display members not belonging to the chosen group
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red
-* Item-2: When there are too many items, there will be a scroll bar to help you scroll up and down 
-* Item-3: 
-    * When there are too many items, there will be a scroll bar to help you scroll up and down
-    * the result does not include anonymous members   
-* Item-4: 
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-2
-  * When you click on Item-4, members displayed and chosen on Item-2 will be transferred into Item-3 
-* Item-5:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-3
-  * When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2.
-* Item-6: 
-  * When you hover the mouse pointer over Item-6:
-    * the color background changes
-    * the size increases 
-  * When you click on it, a message should appear to confirm your action
-* Item-7: 
-  * When you hover the mouse pointer over Item-7:
-    * the color background changes
-    * the size increases
-  * When you click on it, a message should be displayed to alert if its name is the same with another one
-* Item-8: 
+* Item-2: 
   * When you click on Item-8:
     * a new group will be created, the initial name is "New group"
     * you can not use functions of Item-4 and Item-5 for the group until you change its name 
   * When you hover the mouse pointer over Item-8:
     * the color background changes
     * the size increases
+* Item-4: 
+  * When you hover the mouse pointer over it, the background color changes to red
+  * disabled if there is no members displayed on Item-2
+  * When you click on Item-4, members displayed and chosen on Item-2 will be transferred into Item-3 
+* Item-5: 
+  * When you hover the mouse pointer over Item-7:
+    * the color background changes
+    * the size increases
+  * When you click on it, a message should be displayed to alert if its name is the same with another one
+* Item-6: 
+  * When there are too many items, there will be a scroll bar to help you scroll up and down
+* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down 
+* Item-8: 
+  * When you hover the mouse pointer over Item-6:
+    * the color background changes
+    * the size increases 
+  * When you click on it, a message should appear to confirm your action
+* Item-9:
+  * When you hover the mouse pointer over it, the background color changes to red
+  * disabled if there is no members displayed on Item-3
+  * When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2.
 * Item-10:
   * Search for desired users by typing any keywords
   * the result will be displayed on Item-3
 * Item-11: 
-  * When there are too many items, there will be a scroll bar to help you scroll up and down
+    * When there are too many items, there will be a scroll bar to help you scroll up and down
+    * the result does not include anonymous members   
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
