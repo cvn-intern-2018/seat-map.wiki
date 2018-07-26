@@ -21,47 +21,54 @@
 
 # <a name="specification">Specification</a>
 ## <a name="arrange-seat">Arrange seat</a>
-![Arrange seat](https://imgur.com/V7OlsM8.jpg)
+![Arrange seat](https://imgur.com/SI3pMcR.jpg)
 ## <a name="arrange-seat-delete">Arrange seat - Delete seat map</a>
 ![Arrange seat - Delete seat map](https://imgur.com/yS0coT7.jpg)
 
 ## <a name="summary">Summary</a>
-When admin user click on `Add seat map` button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
+When admin user created a new seat map or click on edit seat map button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
 
 ### <a name="item-descriptions">Item descriptions</a>
-* Item-1: Seat map name.
+* Item-1: Text input field seat map name.
 * Item-2: User list.
 * Item-3: User search field.
-* Item-4: Display name under arranged user's avatar.
-* Item-5: Display user group in arranged user's information box.
-* Item-6: Set the size of arranged user's avatar.
+* Item-4: Checkbox toggle display name under arranged user's avatar.
+* Item-5: Checkbox toggle display user group in arranged user's information box.
+* Item-6: Buttons zoom in/out seat map.
 * Item-7: Arrange seat area.
 * Item-8: Arranged user on seat map.
 * Item-9: Arranged user's information box.
-* Item-10: Remove arranged user from seat map.
-* Item-11: Save changes on seat map.
-* Item-12: Discard all unsaved change on seat map.
-* Item-13: Delete seat map.
+* Item-10: Button remove arranged user from seat map.
+* Item-11: Scrollbar to view large seat map or zoom.
+* Item-12: Button discard all unsaved change on seat map.
+* Item-13: Button delete seat map.
+* Item-14: Button save changes on seat map.
 
 ### <a name="operations">Operations</a>
-* When admin click on `Edit seat map` button or after create seat map, admin will be directed to this page.
-* Item-2: When admin drag a user from item-2 and drop to item-7, that user will be disappeared from item-2 and appear on item 7.
-* Item-3: When admin typing some text in the item-3, users in item-2 will be filtered to users have the name matched with the keyword excluding arranged users.
-* Item-4: When admin toggle item-4, user name under avatar of arranged user will be shown/hidden.
-* Item-5: When admin toggle item-5, user's group information in information box of arranged user will be shown/hidden.
-* Item-6: When user change the value of item-6:
-  * If the value is a number:
-    * If the value in the range of 10-200 size of arranged users's avatar will be set to this number.
-    * Else the value will be set to the 10 if the value smaller than 10 or 200 if the value greater than 200.
-  * If the value is not a number, size of arranged users's avatar will be set to 50 as default.
-* Item-8: When admin hover on item-8, user's information box will be shown. When admin leave the mouse from item-8, user's information box will be hidden.
-* Item-10: When admin click on item-10, arranged user will be removed from item-7 and return back to item-2.
-* Item-11: When admin click on item-11, all changed will be saved and the site will be directed to detail page of that seat map.
-* Item-12: When admin click on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
-* Item-13: When admin click on item-13, a popup of [Delete seat map](#arrange-seat-delete) will appear to confirm that admin really want to delete that seat map.
-  * If admin click on item-1 of the popup, the seat map will be delete and the site will be directed to Admin home.
-  * If admin click on item-2 of the popup, the popup will be disappeared and admin can continue to arrange the seat map.
-
+* Item-1: Display seat map name in the box and allow to edit.
+* Item-2: When admin drags a user from item-2:
+  * If admin drops to item-7, that user will be disappeared from item-2 and appear on item 7.
+  * If admin drops outside of item-7, that user will return to item-2.
+* Item-3: When admin types some text in the item-3, after 0.5s without changing, users in item-2 will be filtered to users have the name matched with the keyword excluding arranged users.
+* Item-4: When admin toggles item-4:
+  * If it unchecks the check box, names under avatar of arranged users will be hidden.
+  * If it checks the check box, names under avatar of arranged users will be shown.
+* Item-5: When admin toggles item-5:
+  * If it unchecks the check box, user's group information in information box of arranged user will be hidden.
+  * If it checks the check box, user's group information in information box of arranged user will be shown.
+* Item-6: When admin clicks on those button, the map image in item-7 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change.
+* Item-8: 
+  * When admin hovers on item-8 of a user, item-9 of that user will be shown. When admin leaves the mouse from item-8 and item-9 of a user, item-9 of that user will be hidden.
+  * When admin drags item-8 of a user:
+    * If admin drops to item-7, that user will be move to new position where admin droped on item-7.
+    * If admin drops outside of item-7, that user will return to item-2.
+* Item-10: When admin clicks on item-10 of an arraged user, that user will be removed from item-7 and returns back to item-2.
+* Item-11: As default, the scrollbar is disable. when the seat map size is greater than the viewport, it will be enabled.
+* Item-12: When admin clicks on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
+* Item-13: When admin clicks on item-13, a popup of [Delete seat map](#arrange-seat-delete) will appear to confirm that admin really want to delete that seat map.
+  * If admin clicks on item-1 of the popup, the seat map will be delete and the site will be directed to Admin home.
+  * If admin clicks on item-2 of the popup, the popup will be disappeared and admin can continue to arrange the seat map.
+* Item-14: When admin clicks on item-14, all changes will be validated and saved if all inputs passed the validation. Then, the site will be redirected to detail page of that seat map. Otherwise, errors will be prompted to the admin.
    
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>
@@ -88,11 +95,13 @@ This feature require `seat_map` table.
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
 * Action /seatmap/edit/{seatmap_id}
+
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
 | Add         | seatmap_id    | String  | Seat map ID       |
 
 * Action /seatmap/save/{seatmap_id}
+
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
 | Add         | _token        | String  | Hidden CSRF token |
@@ -101,6 +110,7 @@ This feature require `seat_map` table.
 | Add         | seat_info     | String  | Information about setting and user seat in JSON format |
 
 * Action /seatmap/delete/{seatmap_id}
+
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|
 | Add         | _token        | String  | Hidden CSRF token |

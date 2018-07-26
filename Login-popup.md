@@ -35,7 +35,8 @@ None
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
-* Action /login
+* POST /login
+
 | Change type   | Parameters        | Value   | Note                      |
 |---------------|-------------------|---------|---------------------------|
 | Add           | _token            | String  | Hidden CSRF token         |
