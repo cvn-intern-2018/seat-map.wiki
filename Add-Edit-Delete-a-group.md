@@ -61,8 +61,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   * disabled if there is no members displayed on Item-11
   * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7
   * a message should be displayed to confirm your action in case there are any members belonging to other groups
-* Item-10:
-  * type any keywords to filter the list displayed on Item-11
+* Item-10: you can type any keywords to filter the list displayed on Item-11
 * Item-11:
   * The initial list includes all the members not belonging to the chosen group   
   * When there are too many items, there will be a scroll bar to help you scroll up and down
