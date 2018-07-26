@@ -10,7 +10,7 @@
     * [user_seat](#constraints-user-seat)
 # <a name="specification">Specification</a>
 ## <a name="class-diagram">Class diagram</a>
-![alt text](https://i.imgur.com/zB1ezrI.png "Cybo")
+![alt text](https://i.imgur.com/GitMI9m.png "Cybo")
 ## <a name="tables">Tables</a>
 ### <a name="table-seat-map">seat_map</a>
 
