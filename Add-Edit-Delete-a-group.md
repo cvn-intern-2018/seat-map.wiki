@@ -27,39 +27,45 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red
 * Item-2: 
-  * When you click on Item-8:
-    * a new group will be created, the initial name is "New group"
-    * you can not use functions of Item-4 and Item-5 for the group until you change its name 
-  * When you hover the mouse pointer over Item-8:
+  * Steps to create a new group:
+    * enter a name in the text field
+    * rules of the name
+      * contain at least one letter
+      * do not contain special characters
+    * click on the button on the right
+    * a message should be displayed to confirm your action
+  * When you hover the mouse pointer over the button:
     * the color background changes
     * the size increases
 * Item-4: 
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-2
-  * When you click on Item-4, members displayed and chosen on Item-2 will be transferred into Item-3 
-* Item-5: 
-  * When you hover the mouse pointer over Item-7:
-    * the color background changes
-    * the size increases
-  * When you click on it, a message should be displayed to alert if its name is the same with another one
-* Item-6: 
-  * When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down 
-* Item-8: 
-  * When you hover the mouse pointer over Item-6:
+  * When you hover the mouse pointer over it:
     * the color background changes
     * the size increases 
   * When you click on it, a message should appear to confirm your action
+* Item-5: 
+  * When you hover the mouse pointer over it:
+    * the color background changes
+    * the size increases
+  * When you click on it, a message should be displayed to alert if its name is the same with another one
+  * rules of the name
+    * contain at least one letter
+    * do not contain special characters
+* Item-6: When there are too many items, there will be a scroll bar to help you scroll up and down
+* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down 
+* Item-8: 
+  * When you hover the mouse pointer over it, the background color changes to red
+  * disabled if there is no members displayed on Item-7
+  * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11
 * Item-9:
   * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no members displayed on Item-3
-  * When you click on Item-5, members displayed and chosen on Item-3 will be transferred into Item-2.
+  * disabled if there is no members displayed on Item-11
+  * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7
+  * a message should be displayed to confirm your action in case there are any members belonging to other groups
 * Item-10:
-  * Search for desired users by typing any keywords
-  * the result will be displayed on Item-3
-* Item-11: 
-    * When there are too many items, there will be a scroll bar to help you scroll up and down
-    * the result does not include anonymous members   
+  * type any keywords to filter the list displayed on Item-11
+* Item-11:
+  * The initial list includes all the members not belonging to the chosen group   
+  * When there are too many items, there will be a scroll bar to help you scroll up and down
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
