@@ -45,7 +45,7 @@ When admin user created a new seat map or click on edit seat map button, admin w
 * Item-14: Button save changes on seat map.
 
 ### <a name="operations">Operations</a>
-* Item-1: Display seat map name in the box and allow to edit.
+* Item-1: Display seat map name in the box and allow to edit. This item accept alphanumeric, space, slash, hyphen, parentheses and square brackets characters.
 * Item-2: When admin drags a user from item-2:
   * If admin drops to item-7, that user will be disappeared from item-2 and appear on item 7.
   * If admin drops outside of item-7, that user will return to item-2.
@@ -56,7 +56,7 @@ When admin user created a new seat map or click on edit seat map button, admin w
 * Item-5: When admin toggles item-5:
   * If it unchecks the check box, user's group information in information box of arranged user will be hidden.
   * If it checks the check box, user's group information in information box of arranged user will be shown.
-* Item-6: When admin clicks on those button, the map image in item-7 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change.
+* Item-6: When admin clicks on those button, the map image in item-7 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change. There are 4 levels of zoom: x1 - x4 of viewport width.
 * Item-8: 
   * When admin hovers on item-8 of a user, item-9 of that user will be shown. When admin leaves the mouse from item-8 and item-9 of a user, item-9 of that user will be hidden.
   * When admin drags item-8 of a user:

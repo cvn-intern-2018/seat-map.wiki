@@ -35,7 +35,8 @@ When admin user click on `Add seat map` button, admin will be directed to this p
 
 ### <a name="operations">Operations</a>
 * Item-2: Only display when there are exceptions with inputs user submitted.
-* Item-5: When user click on `Browser` button, a dialog will appear allow user to select an image file from local computer to use as the seat map. Supported file type are jpg, png.
+* Item-4: This item accepts alphanumeric, space, slash, hyphen, parentheses and square brackets characters.
+* Item-5: When user click on `Browser` button, a dialog will appear allow user to select an image file from local computer to use as the seat map. Supported file type are jpg.
   * If user provided a file which is not supported, user will be prompted to try another file.
 * Item-6: When user click on:
   * If user has provided all the information, data will be saved to the database and its ID will be used as the name for seat map image after uploading to the server; image will be stored at `/public/seat-map` user will be directed to [Arrange seat](Arrange-seat) page.
