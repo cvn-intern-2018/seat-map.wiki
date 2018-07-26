@@ -44,11 +44,11 @@
 - Item 6: 
     - ``Remove seat map`` button.
     - Only admin can see this button.
-    - It's only shown when the seat map is on hover. 
-- Item 7: 
+    - It's hidden by default.
+- Item 7:
     - ``Edit seat map`` button.
     - Only admin can see this button.
-    - It's only shown when the seat map is on hover.
+    - It's hidden by default .
 - Item 8: 
   - Name of the seat map.
 - Item 9
@@ -72,7 +72,9 @@
     - The admin user will be redirected to [the "Add seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Add-seat-map).
 - When item 4 is clicked: 
     - Users will be redirected to [the "Seat map detail" page](https://github.com/cvn-intern-2018/seat-map/wiki/Seat-map-detail) of that seat map.
-
+- When Item 4 is on hover:
+    - Item 6 and item 7 will be shown.
+    - Item 4 will be enlarged.
 - When Item 6 is clicked:
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
 ![alt text](https://i.imgur.com/knFbroT.png?1 "Delete pop-up")
