@@ -108,4 +108,10 @@ Admin can add a new user, delete or change information of existing users by clic
   * The field "Full name" contain at least one letter.
 * Fail
   * Contain special characters.
-  * Try to make a SQL injection attack. 
+  * Try to make a SQL injection attack.
+## Delete a user
+* Success
+  * The action has been confirmed before.
+* Fail
+  * Delete an admin.
+  * The action has not been confirmed before.   

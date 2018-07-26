@@ -116,5 +116,16 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Fail
   * Leave the input blank.
   * Contain special characters.
-  * The same name with another one.
+  * The same name with another group.
   * Try to make a SQL injection attack.
+## Add users to a group
+* Success
+  * The users do not belong to any groups.
+  * You confirm the action in case there are any users belonging to other groups.
+* Fail
+  *  You do not confirm your action in case there are any users belonging to other groups.
+## Delete a group
+* Success
+  * The action has been confirmed before.
+* Fail
+  * The action has not been confirmed before.
