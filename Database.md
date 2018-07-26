@@ -36,7 +36,8 @@ CREATE TABLE `users` (
   `email` varchar(100) UNIQUE KEY COLLATE utf32_vietnamese_ci DEFAULT NULL,  
   `permission` int(11) NOT NULL DEFAULT '0',  
   `username` varchar(100) UNIQUE KEY COLLATE utf32_vietnamese_ci NOT NULL,  
-  `short_name` varchar(100) COLLATE utf32_vietnamese_ci NOT NULL  
+  `short_name` varchar(100) COLLATE utf32_vietnamese_ci NOT NULL,
+  `phone` varchar(15) COLLATE utf32_vietnamese_ci NOT NULL    
 )  ENGINE=InnoDB DEFAULT CHARSET=utf32 COLLATE=utf32_vietnamese_ci;
 ```
 
