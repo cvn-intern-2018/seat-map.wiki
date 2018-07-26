@@ -75,7 +75,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "user_group" table
-  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for further information  
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.  
 ### Data
 > Operations on "user_group" table
 * Delete <table>

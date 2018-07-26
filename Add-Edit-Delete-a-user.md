@@ -29,7 +29,7 @@ Admin can add a new user, delete or change information of existing users by clic
 * Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2:
   * When you hover the mouse pointer over the button on the right, its background color changes to red.
-  * Enter a name(at least one letter) in the text field, then click on the button to add a new user. 
+  * You should enter a name(at least one letter) in the text field, then click on the button to add a new user. 
 * Item-3:
   * When you hover the mouse pointer over it, the background color changes to red.
   * You can not delete an admin.
@@ -52,20 +52,21 @@ Admin can add a new user, delete or change information of existing users by clic
   * When you click on it, a message should be displayed to confirm your action.
 * Item-9:
   * Allow you to change the information of the fields after clicking on it.
-  * The initial value of all the fields is empty.
+  * The initial value of all the fields(Except "full name") is empty.
+  * The field "Full name" must contain at least one letter.
   * Invalid input: contain special characters.
-  * Email format: ex: john@gmail.com.
+  * Requested email format: ex: john@gmail.com.
 * Item-10: When you click on it, it will bring all the fields displayed on Item-9 to the initial state.
 * Item-11: 
   * When you click on it
     * It will save all the changes you have made on Item-9.
-    * In case you type any special characters, a warning message should be displayed. 
+    * In case you do not follow the rules, a warning message should be displayed. 
 * Item-12: When you click on it, it will discard all the changes you have made on Item-9.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "users" table
-  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for further information
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.
   
 ### Data
 > Operations on table "users"
@@ -103,8 +104,8 @@ Admin can add a new user, delete or change information of existing users by clic
 # Checklist
 ## Save information of a user
 * Success
-  * Valid input
-  * Match the requested email format
+  * Match the requested email format.
+  * The field "Full name" contain at least one letter.
 * Fail
-  * Contain special characters
-  * Try to make a SQL injection attack 
+  * Contain special characters.
+  * Try to make a SQL injection attack. 
