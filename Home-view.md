@@ -48,7 +48,7 @@
 - Item 7:
     - ``Edit seat map`` button.
     - Only the admin user can see this button.
-    - It's hidden by default .
+    - It's hidden by default.
 - Item 8: 
   - Name of the seat map.
 - Item 9
@@ -78,9 +78,9 @@
 - When Item 6 is clicked:
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
 ![alt text](https://i.imgur.com/knFbroT.png?1 "Delete pop-up")
-    - If they choose ``Delete``, that seat map will be deleted, then the page will be reloaded.
+    - If they choose ``Delete``, that seat map will be deleted, then the page will be reloaded. If they choose "Cancel" the pop-up will disappear.
 - When Item 7 is clicked: 
-    - admin will be redirected to [the "Edit seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat) of that seat map.
+    - The Admin user will be redirected to [the "Edit seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat) of that seat map.
 - When Item 10 is clicked: 
     - Users will be redirected to the current page number -1.
 - When Item 11 is clicked: 
