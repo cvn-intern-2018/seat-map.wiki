@@ -104,13 +104,6 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   </table>
   
 # Checklist
-## User search
-* Success
-  * Valid input.
-* Fail
-  * Contain special characters.
-  * Try to make a SQL injection attack.
-  * Try to make a XSS attack.
 ## Change the name of groups
 * Success
   * Contain at least one letter.
