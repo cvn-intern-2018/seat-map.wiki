@@ -60,11 +60,11 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down.
 * Item-8: 
   * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there is no members displayed on Item-7.
+  * Disabled if there are no members displayed on Item-7.
   * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11.
 * Item-9:
   * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there is no members displayed on Item-11.
+  * Disabled if there are no members displayed on Item-11.
   * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7.
   * A message should be displayed to confirm your action in case there are any members belonging to other groups.
 * Item-10: You can type any keywords to filter the list displayed on Item-11.

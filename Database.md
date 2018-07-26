@@ -10,7 +10,7 @@
     * [user_seat](#constraints-user-seat)
 # <a name="specification">Specification</a>
 ## <a name="class-diagram">Class diagram</a>
-![alt text](https://i.imgur.com/zB1ezrI.png "Cybo")
+![alt text](https://i.imgur.com/GitMI9m.png "Cybo")
 ## <a name="tables">Tables</a>
 ### <a name="table-seat-map">seat_map</a>
 
@@ -36,7 +36,8 @@ CREATE TABLE `users` (
   `email` varchar(100) UNIQUE KEY COLLATE utf32_vietnamese_ci DEFAULT NULL,  
   `permission` int(11) NOT NULL DEFAULT '0',  
   `username` varchar(100) UNIQUE KEY COLLATE utf32_vietnamese_ci NOT NULL,  
-  `short_name` varchar(100) COLLATE utf32_vietnamese_ci NOT NULL  
+  `short_name` varchar(100) COLLATE utf32_vietnamese_ci NOT NULL,
+  `phone` varchar(15) COLLATE utf32_vietnamese_ci NOT NULL    
 )  ENGINE=InnoDB DEFAULT CHARSET=utf32 COLLATE=utf32_vietnamese_ci;
 ```
 
@@ -96,8 +97,8 @@ none
  ### <a name="constraints-user_seat">user_seat</a>
  ```
 ALTER TABLE `user_seat`
-  ADD CONSTRAINT `seat_map_id` FOREIGN KEY (`seat_map_id`) REFERENCES `seat_map` (`id`),
-  ADD CONSTRAINT `user_id_users_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`);
+  ADD CONSTRAINT `seat_map_id` FOREIGN KEY (`seat_map_id`) REFERENCES `seat_map` (`id`) ON DELETE CASCADE,
+  ADD CONSTRAINT `user_id_users_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE;
 ```
  #### Description
-none
+ When you delete a user or a seat map, all of its user_seat will be deleted too.
