@@ -9,7 +9,7 @@
     * [List](#list) 
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a user</a>
-![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/25/Capture828a1.png)
+![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/26/Capture.png)
 ## <a name="summary">Summary</a>
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
 > <a name="itemdescriptions">Item descriptions</a>
@@ -18,9 +18,9 @@ Admin can add a new user, delete or change information of existing users by clic
 * Item-3: Delete the current user
 * Item-4: "Name" label
 * Item-5: Display all users
-* Item-6: Change the current avatar
-* Item-7: Delete the current avatar
-* Item-8: Display an avatar
+* Item-6: Display an avatar
+* Item-7: Change the current avatar
+* Item-8: Delete the current avatar
 * Item-9: Display personal information of the user
 * Item-10: Reset all information
 * Item-11: Save changes
@@ -42,11 +42,11 @@ Admin can add a new user, delete or change information of existing users by clic
 * Item-5:
   * Administrators will come first, then members
   * When there are too many items, there will be a scroll bar to help you scroll up and down
-* Item-6:
+* Item-7:
   * When you hover the mouse pointer over it, the background color changes to red
   * when you click on it, a file dialog should be displayed for you to choose an image
   * the avatar will not change if the image is too small
-* Item-7:
+* Item-8:
   * When you hover the mouse pointer over it, the background color changes to red
   * disabled if there is no avatar
   * when you click on it, a message should be displayed to confirm your action
