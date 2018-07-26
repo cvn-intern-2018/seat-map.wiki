@@ -34,6 +34,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       * do not contain special characters
     * click on the button on the right
     * a message should be displayed to confirm your action
+    * 
   * When you hover the mouse pointer over the button:
     * the color background changes
     * the size increases

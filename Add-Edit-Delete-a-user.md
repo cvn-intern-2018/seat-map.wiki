@@ -11,49 +11,49 @@
 ## <a name="aed">Add/Edit/Delete a user</a>
 ![Add/Edit info](http://sv1.upsieutoc.com/2018/07/26/Capture829cbc8cdaacb372.png)
 ## <a name="summary">Summary</a>
-Admin can add a new user, delete or change information of existing users by clicking on the "Users" link
+Admin can add a new user, delete or change information of existing users by clicking on the "Users" link.
 > <a name="itemdescriptions">Item descriptions</a>
-* Item-1: "Users" link
-* Item-2: Add a new user
-* Item-3: Delete the current user
-* Item-4: "Name" label
-* Item-5: Display all users
-* Item-6: Display an avatar
-* Item-7: Change the current avatar
-* Item-8: Delete the current avatar
-* Item-9: Display personal information of the user
-* Item-10: Reset all information
-* Item-11: Save changes
-* Item-12: Unsave changes
+* Item-1: "Users" link.
+* Item-2: Add a new user.
+* Item-3: Delete the current user.
+* Item-4: "Name" label.
+* Item-5: Display all users.
+* Item-6: Display an avatar.
+* Item-7: Change the current avatar.
+* Item-8: Delete the current avatar.
+* Item-9: Display personal information of the user.
+* Item-10: Reset all information.
+* Item-11: Save changes.
+* Item-12: Unsave changes.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red
+* Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2:
-  * When you hover the mouse pointer over the button on the right, its background color changes to red
-  * enter a name(at least one letter) in the text field, then click on the button to add a new user 
+  * When you hover the mouse pointer over the button on the right, its background color changes to red.
+  * Enter a name(at least one letter) in the text field, then click on the button to add a new user. 
 * Item-3:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * you can not delete an admin
-  * a message should be displayed to confirm your action
+  * When you hover the mouse pointer over it, the background color changes to red.
+  * You can not delete an admin.
+  * A message should be displayed to confirm your action.
 * Item-4:
-  * Display the name of a user
+  * Display the name of a user.
   * When you click on it
-    * the background color changes to green
-    * the information and avatar of the user will be display on Item-8 and Item-9, respectively
+    * The background color changes to green.
+    * The information and avatar of the user will be display on Item-8 and Item-9, respectively.
 * Item-5:
-  * Administrators will come first, then members
-  * When there are too many items, there will be a scroll bar to help you scroll up and down
+  * Administrators will come first, then members.
+  * When there are too many items, there will be a scroll bar to help you scroll up and down.
 * Item-7:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * when you click on it, a file dialog should be displayed for you to choose an image
-  * the avatar will not change if the image is too small
+  * When you hover the mouse pointer over it, the background color changes to red.
+  * when you click on it, a file dialog should be displayed for you to choose an image.
+  * The avatar will not change if the image is too small.
 * Item-8:
-  * When you hover the mouse pointer over it, the background color changes to red
-  * disabled if there is no avatar
-  * when you click on it, a message should be displayed to confirm your action
+  * When you hover the mouse pointer over it, the background color changes to red.
+  * Disabled if there is no avatar.
+  * When you click on it, a message should be displayed to confirm your action.
 * Item-9:
-  * allow you to change the information of the fields after clicking on it
-  * invalid input: contain special characters
-  * email format: ex: john@gmail.com
+  * Allow you to change the information of the fields after clicking on it.
+  * Invalid input: contain special characters.
+  * Email format: ex: john@gmail.com.
 
 
 
@@ -100,8 +100,8 @@ Admin can add a new user, delete or change information of existing users by clic
 # Checklist
 ## Save information of a user
 * Success
-  * valid input
-  * match the requested email format
+  * Valid input
+  * Match the requested email format
 * Fail
   * Contain special characters
   * Try to make a SQL injection attack 
