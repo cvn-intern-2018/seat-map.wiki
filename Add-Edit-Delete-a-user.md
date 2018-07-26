@@ -14,17 +14,17 @@
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link.
 > <a name="itemdescriptions">Item descriptions</a>
 * Item-1: "Users" link.
-* Item-2: Add a new user.
-* Item-3: Delete the current user.
-* Item-4: "Name" label.
-* Item-5: Display all users.
-* Item-6: Display an avatar.
-* Item-7: Change the current avatar.
-* Item-8: Delete the current avatar.
-* Item-9: Display personal information of the user.
-* Item-10: Reset all information.
-* Item-11: Save changes.
-* Item-12: Unsave changes.
+* Item-2: An area to add a new user.
+* Item-3: A button to delete the corresponding user.
+* Item-4: A label.
+* Item-5: An area to display all users.
+* Item-6: An area to display an avatar.
+* Item-7: A button to change the avatar.
+* Item-8: A button to delete the current avatar.
+* Item-9: An area to display personal information of the user.
+* Item-10: A button to reset all information.
+* Item-11: A button to save changes.
+* Item-12: A button to discard changes.
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2:
@@ -52,12 +52,15 @@ Admin can add a new user, delete or change information of existing users by clic
   * When you click on it, a message should be displayed to confirm your action.
 * Item-9:
   * Allow you to change the information of the fields after clicking on it.
+  * The initial value of all the fields is empty.
   * Invalid input: contain special characters.
   * Email format: ex: john@gmail.com.
-
-
-
-
+* Item-10: When you click on it, it will bring all the fields displayed on Item-9 to the initial state.
+* Item-11: 
+  * When you click on it
+    * It will save all the changes you have made on Item-9.
+    * In case you type any special characters, a warning message should be displayed. 
+* Item-12: When you click on it, it will discard all the changes you have made on Item-9.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
