@@ -14,22 +14,22 @@
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link.
 > <a name="itemdescriptions">Item descriptions</a>
 * Item-1: "Users" link.
-* Item-2: Add a new user.
-* Item-3: Delete the current user.
-* Item-4: "Name" label.
-* Item-5: Display all users.
-* Item-6: Display an avatar.
-* Item-7: Change the current avatar.
-* Item-8: Delete the current avatar.
-* Item-9: Display personal information of the user.
-* Item-10: Reset all information.
-* Item-11: Save changes.
-* Item-12: Unsave changes.
+* Item-2: An area to add a new user.
+* Item-3: A button to delete the corresponding user.
+* Item-4: A label.
+* Item-5: An area to display all users.
+* Item-6: An area to display an avatar.
+* Item-7: A button to change the avatar.
+* Item-8: A button to delete the current avatar.
+* Item-9: An area to display personal information of the user.
+* Item-10: A button to reset all information.
+* Item-11: A button to save changes.
+* Item-12: A button to discard changes.
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2:
   * When you hover the mouse pointer over the button on the right, its background color changes to red.
-  * Enter a name(at least one letter) in the text field, then click on the button to add a new user. 
+  * You should enter a name(at least one letter) in the text field, then click on the button to add a new user. 
 * Item-3:
   * When you hover the mouse pointer over it, the background color changes to red.
   * You can not delete an admin.
@@ -52,17 +52,21 @@ Admin can add a new user, delete or change information of existing users by clic
   * When you click on it, a message should be displayed to confirm your action.
 * Item-9:
   * Allow you to change the information of the fields after clicking on it.
+  * The initial value of all the fields(Except "full name") is empty.
+  * The field "Full name" must contain at least one letter.
   * Invalid input: contain special characters.
-  * Email format: ex: john@gmail.com.
-
-
-
-
+  * Requested email format: ex: john@gmail.com.
+* Item-10: When you click on it, it will bring all the fields displayed on Item-9 to the initial state.
+* Item-11: 
+  * When you click on it
+    * It will save all the changes you have made on Item-9.
+    * In case you do not follow the rules, a warning message should be displayed. 
+* Item-12: When you click on it, it will discard all the changes you have made on Item-9.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "users" table
-  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for further information
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.
   
 ### Data
 > Operations on table "users"
@@ -74,7 +78,7 @@ Admin can add a new user, delete or change information of existing users by clic
          VALUES (user_name)</th>
   </table> 
 * Update <table>
-    <th>Update users SET name = user_name WHERE id = user_id</th>
+    <th>Update users SET name = user_name, phone = user_phonenumber, email = email, user_group_id = group_id WHERE id = user_id</th>
   </table>  
 ## <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
@@ -100,8 +104,14 @@ Admin can add a new user, delete or change information of existing users by clic
 # Checklist
 ## Save information of a user
 * Success
-  * Valid input
-  * Match the requested email format
+  * Match the requested email format.
+  * The field "Full name" contain at least one letter.
 * Fail
-  * Contain special characters
-  * Try to make a SQL injection attack 
+  * Contain special characters.
+  * Try to make a SQL injection attack.
+## Delete a user
+* Success
+  * The action has been confirmed before.
+* Fail
+  * Delete an admin.
+  * The action has not been confirmed before.   

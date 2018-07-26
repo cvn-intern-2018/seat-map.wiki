@@ -14,19 +14,20 @@
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
 * Item-1: "Groups" link.
-* Item-2: Add a new group.
+* Item-2: An area to add a new group.
 * Item-3: "Group name" label.
-* Item-4: Delete a group.
-* Item-5: Change the name of the group.
-* Item-6: Display all groups.
-* Item-7: Display all members of a group.
-* Item-8: Remove users.
-* Item-9: Add users.
+* Item-4: A button to delete a group.
+* Item-5: A button change the name of the group.
+* Item-6: An area to display all groups.
+* Item-7: An area to display all members of a group.
+* Item-8: A button to remove users.
+* Item-9: A button to add users.
 * Item-10: Search tool.
-* Item-11: Display members not belonging to the chosen group.
+* Item-11: An area to display members not belonging to the chosen group.
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red.
-* Item-2: 
+* Item-2:
+  * Include a text field and a button.
   * Steps to create a new group:
     * Enter a name in the text field.
     * Rules of the name.
@@ -37,6 +38,11 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   * When you hover the mouse pointer over the button
     * The color background changes.
     * The size increases.
+* Item-3:
+  * Display the name of a group.
+  * When you click on it
+    * The background color changes to green
+    * All members of the group will be displayed on Item-7.
 * Item-4: 
   * When you hover the mouse pointer over it
     * The color background changes.
@@ -54,11 +60,11 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down.
 * Item-8: 
   * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there is no members displayed on Item-7.
+  * Disabled if there are no members displayed on Item-7.
   * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11.
 * Item-9:
   * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there is no members displayed on Item-11.
+  * Disabled if there are no members displayed on Item-11.
   * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7.
   * A message should be displayed to confirm your action in case there are any members belonging to other groups.
 * Item-10: You can type any keywords to filter the list displayed on Item-11.
@@ -69,7 +75,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 ## <a name="schemedata">Schema, data</a>
 ### Schema
 > "user_group" table
-  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for further information  
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.  
 ### Data
 > Operations on "user_group" table
 * Delete <table>
@@ -110,5 +116,16 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Fail
   * Leave the input blank.
   * Contain special characters.
-  * The same name with another one.
+  * The same name with another group.
   * Try to make a SQL injection attack.
+## Add users to a group
+* Success
+  * The users do not belong to any groups.
+  * You confirm the action in case there are any users belonging to other groups.
+* Fail
+  *  You do not confirm your action in case there are any users belonging to other groups.
+## Delete a group
+* Success
+  * The action has been confirmed before.
+* Fail
+  * The action has not been confirmed before.
