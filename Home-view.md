@@ -57,12 +57,12 @@
   - ``Previous page`` button.
   - If the current page number is "1", this button cant be clicked.
 - Item 11:
-  - Page button.
+  - Page buttons.
   - The button of the current page's background is black, others are grey.
 - Item 12:
   - ``Next page`` button.
     - If the current page number is the last page number, this button can't be clicked.
-
+>Item 10,11,12 are used for pagination of the seat maps list , you can read more about pagination here: https://en.wikipedia.org/wiki/Pagination#Pagination_in_word_processing,_desktop_publishing,_and_digital_typesetting
 
  ### <a name="operations">Operations</a>
 
