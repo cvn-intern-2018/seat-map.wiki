@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Screen](https://upanhtocdo.com/images/2018/07/27/Capture218012fffaafcb5a.png)
+![Screen](http://sv1.upsieutoc.com/2018/07/27/Captured6d7f07eb6e6d8e5.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -27,7 +27,9 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-12: A button to discard changes.
 * Item-13: A button to save changes.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red.
+* Item-1: 
+  * When you hover the mouse pointer over it, the link changes to orange.
+  * When you click on it, the link changes to orange.
 * Item-2:
   * Include a text field and a button.
   * Steps to create a new group:
@@ -105,6 +107,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   </table>  
 ##  <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
+  * POST /group/save/
   <table>
     <th>Change type</th>
     <th>Parameters</th>
@@ -115,12 +118,6 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       <td>user_group_id</td>
       <td>string</td>
       <td>id of a group</td>
-    </tr>
-    <tr>
-      <td>Add</td>
-      <td>user_group_name</td>
-      <td>string</td>
-      <td>name of a group</td>
     </tr>
   </table>
   

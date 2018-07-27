@@ -4,12 +4,12 @@
     * [Item descriptions](#itemdescriptions)
     * [Operations](#operations)
 * [Internal specification](#internalspecification)
-  * [Scheme, data](#schemedata)
+  * [Schema, data](#schemedata)
   * [Parameters of request](#parametersofrequest)
     * [List](#list) 
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a user</a>
-![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/26/Capt.png)
+![Add/Edit info](http://sv1.upsieutoc.com/2018/07/27/Capture645830fb2bae7705.png)
 ## <a name="summary">Summary</a>
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link.
 > <a name="itemdescriptions">Item descriptions</a>
@@ -26,7 +26,9 @@ Admin can add a new user, delete or change information of existing users by clic
 * Item-11: A button to save changes.
 * Item-12: A button to discard changes.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red.
+* Item-1: 
+  * When you hover the mouse pointer over it, the link changes to orange.
+  * When you click on it, the link changes to orange.
 * Item-2:
   * When you hover the mouse pointer over the button on the right, its background color changes to red.
   * You should enter a name(at least one letter) in the text field, then click on the button to add a new user. 
@@ -82,6 +84,7 @@ Admin can add a new user, delete or change information of existing users by clic
   </table>  
 ## <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
+* POST /users/save/
   <table>
     <th>Change type</th>
     <th>Parameters</th>
@@ -98,6 +101,24 @@ Admin can add a new user, delete or change information of existing users by clic
       <td>user_name</td>
       <td>string</td>
       <td>name of a user</td>
+    </tr>
+    <tr>
+      <td>Add</td>
+      <td>user_phone</td>
+      <td>string</td>
+      <td>name of a user</td>
+    </tr>
+    <tr>
+       <td>Add</td>
+       <td>user_email</td>
+       <td>string</td>
+       <td>name of a user</td>
+    </tr>
+    <tr>
+       <td>Add</td>
+       <td>user_group_id</td>
+       <td>string</td>
+       <td>name of a user</td>
     </tr>
   </table>
   
