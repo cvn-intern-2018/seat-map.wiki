@@ -107,7 +107,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   </table>  
 ##  <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
-  * POST /group/save
+  * POST /group/save/
   <table>
     <th>Change type</th>
     <th>Parameters</th>

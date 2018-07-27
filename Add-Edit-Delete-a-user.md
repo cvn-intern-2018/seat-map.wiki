@@ -84,6 +84,7 @@ Admin can add a new user, delete or change information of existing users by clic
   </table>  
 ## <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
+* POST /users/save/
   <table>
     <th>Change type</th>
     <th>Parameters</th>
