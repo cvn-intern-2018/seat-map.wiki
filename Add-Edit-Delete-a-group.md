@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Screen](https://upanhtocdo.com/images/2018/07/27/Capture218012fffaafcb5a.png)
+![Screen](https://sv1.uphinhnhanh.com/images/2018/07/27/Capture.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -27,7 +27,9 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-12: A button to discard changes.
 * Item-13: A button to save changes.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red.
+* Item-1: 
+  * When you hover the mouse pointer over it, the link changes to orange.
+  * When you click on it, the link changes to orange.
 * Item-2:
   * Include a text field and a button.
   * Steps to create a new group:
