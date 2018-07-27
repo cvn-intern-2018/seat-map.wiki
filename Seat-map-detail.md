@@ -19,7 +19,7 @@
 * [Restriction](#restriction)
 # <a name="specification">Specification</a>
 ## <a name="seat-map-detail">Seat map detail</a>
-![alt text](https://i.imgur.com/TOLM26O.png "Guest - Seat map detail")
+![alt text](https://i.imgur.com/aLHJNyu.png "Guest - Seat map detail")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat map detail.
 - The admin user can see the seat map detail, edit or delete this seat map.
