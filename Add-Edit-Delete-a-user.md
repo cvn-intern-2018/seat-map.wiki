@@ -26,7 +26,9 @@ Admin can add a new user, delete or change information of existing users by clic
 * Item-11: A button to save changes.
 * Item-12: A button to discard changes.
 > <a name="operations">Operations</a>
-* Item-1: When you hover the mouse pointer over it, the link changes to red.
+* Item-1: 
+  * When you hover the mouse pointer over it, the link changes to orange.
+  * When you click on it, the link changes to orange.
 * Item-2:
   * When you hover the mouse pointer over the button on the right, its background color changes to red.
   * You should enter a name(at least one letter) in the text field, then click on the button to add a new user. 
