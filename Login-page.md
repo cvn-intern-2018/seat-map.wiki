@@ -13,6 +13,8 @@
 # <a name="specification">Specification</a>
 ## <a name="login-page">Login page</a>
 ![Login page](https://imgur.com/ebnBOFg.jpg)
+![Login page - empty user name](https://imgur.com/KJrUvga.jpg)
+![Login page - empty password](https://imgur.com/rD2YXPr.jpg)
 
 ## <a name="summary">Summary</a>
 When user acces this page by URL or had an incorrect login attemp, user will be redirect to this page. User need to enter username or email and password then press Enter or click on Login button to login to the site.

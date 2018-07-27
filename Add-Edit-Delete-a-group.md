@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Add/Edit/Delete a group](https://sv1.uphinhnhanh.com/images/2018/07/27/Capture.png)
+![Screen](https://upanhtocdo.com/images/2018/07/27/Capture218012fffaafcb5a.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -24,6 +24,8 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-9: A button to add users.
 * Item-10: Search tool.
 * Item-11: An area to display members not belonging to the chosen group.
+* Item-12: A button to discard changes.
+* Item-13: A button to save changes.
 > <a name="operations">Operations</a>
 * Item-1: When you hover the mouse pointer over it, the link changes to red.
 * Item-2:
@@ -34,7 +36,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       * Contain at least one letter.
       * Do not contain special characters.
     * Click on the button on the right.
-    * A message should be displayed to confirm your action.
+    * The new group will be inserted on top of the list.
   * When you hover the mouse pointer over the button
     * The color background changes.
     * The size increases.
@@ -48,11 +50,22 @@ Admin can add, edit or delete the name and members of a group by clicking on the
     * The color background changes.
     * The size increases. 
   * When you click on it, a message should appear to confirm your action.
+
+ ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture.png)
 * Item-5: 
   * When you hover the mouse pointer over it
     * The color background changes.
     * The size increases.
-  * When you click on it, a message should be displayed to alert if its name is the same with another one
+  * When you click on it
+    * A pop-up will be displayed for you to enter a new name.
+ 
+    ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture4ab18a693fc49772.png)
+    * A warning message will be displayed in case the name does not follow the rules or is the same with another one.
+
+    ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture8631324a796893d2.png)
+
+     ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture6a5b53885faf479f.png)
+
   * Rules of the name
     * Contain at least one letter.
     * Do not contain special characters.
@@ -71,6 +84,8 @@ Admin can add, edit or delete the name and members of a group by clicking on the
 * Item-11:
   * The initial list includes all the members not belonging to the chosen group.   
   * When there are too many items, there will be a scroll bar to help you scroll up and down.
+* Item-12: When you click on it, all the changes you have made on Item-7 will be discarded.
+* Item-13: When you click on it, all the changes you have made on Item-7 will be saved.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema

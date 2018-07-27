@@ -19,16 +19,16 @@
 * [Restriction](#restriction)
 # <a name="specification">Specification</a>
 ## <a name="seat-map-detail">Seat map detail</a>
-![alt text](https://i.imgur.com/G8wdZfM.png "Guest - Seat map detail")
+![alt text](https://i.imgur.com/aLHJNyu.png "Guest - Seat map detail")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat map detail.
 - The admin user can see the seat map detail, edit or delete this seat map.
 ### <a name="item-descriptions">Item descriptions</a>
 - Item 1:
-    - ``Remove`` seat map button.
+    - `Edit seat map` button.
     - Only admin can see this button.
 - Item 2:
-    - `Edit seat map` button.
+    - ``Remove`` seat map button.
     - Only admin can see this button.
 - Item 3: 
     - Name of the seat map.
@@ -83,10 +83,10 @@
     - The seat-map will scroll horizontally
 
  ### <a name="permissions">Permissions</a>
-| Use          | View seat map | Add seat map | Delete seat map  | Edit seat map  |
-| :-------------:|:------:|:------------:|:----:|:----:|
-| Guest users     | :x: | :x: | :x: |:x:|
-| Admin      | :white_check_mark:      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
+| Use          | View seat map |  Delete seat map  | Edit seat map  |
+| :-------------:|:------------:|:----:|:----:|
+| Guest users     | :white_check_mark: | :x: |:x:|
+| Admin      | :white_check_mark:      |  :white_check_mark: |:white_check_mark: |
 
 
 # <a name="internal">Internal specification</a>

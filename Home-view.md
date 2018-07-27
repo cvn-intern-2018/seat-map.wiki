@@ -19,7 +19,7 @@
 * [Restriction](#restriction)
 # <a name="specification">Specification</a>
 ## <a name="home-view">Home view</a>
-![alt text](https://i.imgur.com/9fUOOdk.png "Guest - Homeview")
+![alt text](https://i.imgur.com/ml09X8A.png "Guest - Homeview")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat maps list.
 - Admin user can see the seat maps list, add, delete or edit each seat map.
@@ -42,11 +42,11 @@
     - Each box includes 8 seat maps except the box on the last page ( minimum is 1 and maximum is 8).
     - Seat maps box is sorted by date created (descending from left to right and from up to down ) 
 - Item 6: 
-    - ``Remove seat map`` button.
+    - ``Edit seat map`` button.
     - Only the admin user can see this button.
     - It's hidden by default.
 - Item 7:
-    - ``Edit seat map`` button.
+    - ``Remove seat map`` button.
     - Only the admin user can see this button.
     - It's hidden by default.
 - Item 8: 
@@ -76,11 +76,11 @@
     - Item 6 and item 7 will be shown.
     - Item 4 will be enlarged.
 - When Item 6 is clicked:
+    - The Admin user will be redirected to [the "Edit seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat) of that seat map.
+- When Item 7 is clicked: 
     - A confirmation pop-up will appear and ask the admin user if they truly want to delete that seat map.
 ![alt text](https://i.imgur.com/knFbroT.png?1 "Delete pop-up")
     - If they choose ``Delete``, that seat map will be deleted, then the page will be reloaded. If they choose "Cancel" the pop-up will disappear.
-- When Item 7 is clicked: 
-    - The Admin user will be redirected to [the "Edit seat map" page](https://github.com/cvn-intern-2018/seat-map/wiki/Arrange-seat) of that seat map.
 - When Item 10 is clicked: 
     - Users will be redirected to the current page number -1.
 - When Item 11 is clicked: 
@@ -88,10 +88,10 @@
 - When Item 12 is clicked: 
     - Users will be redirected to the current page number +1.
  ### <a name="permissions">Permissions</a>
-| Use           | Add seat map  | Delete seat map  | Edit seat map  |
-| :-------------:|:------------:|:----:|:----:|
-| Guest users     | :x: | :x: |:x:|
-| Admin      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
+| Use          | View seat map | Add seat map | Delete seat map  | Edit seat map  |
+| :-------------:|:------:|:------------:|:----:|:----:|
+| Guest users     | :white_check_mark: | :x: | :x: |:x:|
+| Admin      | :white_check_mark:      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
 
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>

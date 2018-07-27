@@ -23,7 +23,7 @@ When user hove on `Login` item on menu, login component will appear. User need t
 * Item-4: Login button.
 
 ### <a name="operations">Operations</a>
-* Item-1: When user hover on, login popup is appeared.
+* Item-1: When user clicks on, login popup will be shown/hidden.
 * Item-4: When user click on, login information will be sent for authentication.
   * If username/email and password matched, user will be redirected to [Admin home](Admin-home) page.
   * If username/email and password mismatched, user will be redirect to login page with error message and will be asked to provide login information again.
