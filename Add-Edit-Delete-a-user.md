@@ -9,7 +9,7 @@
     * [List](#list) 
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a user</a>
-![Add/Edit info](https://sv1.uphinhnhanh.com/images/2018/07/26/Capt.png)
+![Add/Edit info](http://sv1.upsieutoc.com/2018/07/27/Capturede27ee88b81740ee.png)
 ## <a name="summary">Summary</a>
 Admin can add a new user, delete or change information of existing users by clicking on the "Users" link.
 > <a name="itemdescriptions">Item descriptions</a>
