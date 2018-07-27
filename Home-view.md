@@ -19,7 +19,7 @@
 * [Restriction](#restriction)
 # <a name="specification">Specification</a>
 ## <a name="home-view">Home view</a>
-![alt text](https://i.imgur.com/ml09X8A.png "Guest - Homeview")
+![alt text](https://i.imgur.com/aLHJNyu.png "Guest - Homeview")
 ### <a name="summary">Summary</a>
 - Guest users can see the seat maps list.
 - Admin user can see the seat maps list, add, delete or edit each seat map.
