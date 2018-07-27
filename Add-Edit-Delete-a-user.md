@@ -4,7 +4,7 @@
     * [Item descriptions](#itemdescriptions)
     * [Operations](#operations)
 * [Internal specification](#internalspecification)
-  * [Scheme, data](#schemedata)
+  * [Schema, data](#schemedata)
   * [Parameters of request](#parametersofrequest)
     * [List](#list) 
 # <a name="specification">Specification</a>
