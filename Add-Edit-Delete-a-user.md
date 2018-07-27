@@ -101,6 +101,24 @@ Admin can add a new user, delete or change information of existing users by clic
       <td>string</td>
       <td>name of a user</td>
     </tr>
+    <tr>
+      <td>Add</td>
+      <td>user_phone</td>
+      <td>string</td>
+      <td>name of a user</td>
+    </tr>
+    <tr>
+       <td>Add</td>
+       <td>user_email</td>
+       <td>string</td>
+       <td>name of a user</td>
+    </tr>
+    <tr>
+       <td>Add</td>
+       <td>user_group_id</td>
+       <td>string</td>
+       <td>name of a user</td>
+    </tr>
   </table>
   
 # Checklist

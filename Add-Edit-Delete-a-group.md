@@ -9,7 +9,7 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Screen](https://sv1.uphinhnhanh.com/images/2018/07/27/Capture.png)
+![Screen](http://sv1.upsieutoc.com/2018/07/27/Captured6d7f07eb6e6d8e5.png)
 ## <a name="summary">Summary</a>
 Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
 > Item descriptions <a name="itemdescriptions"></a>
@@ -107,6 +107,7 @@ Admin can add, edit or delete the name and members of a group by clicking on the
   </table>  
 ##  <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
+  * POST /group/save
   <table>
     <th>Change type</th>
     <th>Parameters</th>
@@ -117,12 +118,6 @@ Admin can add, edit or delete the name and members of a group by clicking on the
       <td>user_group_id</td>
       <td>string</td>
       <td>id of a group</td>
-    </tr>
-    <tr>
-      <td>Add</td>
-      <td>user_group_name</td>
-      <td>string</td>
-      <td>name of a group</td>
     </tr>
   </table>
   
