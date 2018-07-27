@@ -13,28 +13,27 @@
 # <a name="specification">Specification</a>
 ## <a name="login-page">Login page</a>
 ![Login page](https://imgur.com/ebnBOFg.jpg)
-![Login page - empty user name](https://imgur.com/KJrUvga.jpg)
-![Login page - empty password](https://imgur.com/rD2YXPr.jpg)
 
 ## <a name="summary">Summary</a>
-When user acces this page by URL or had an incorrect login attemp, user will be redirect to this page. User need to enter username or email and password then press Enter or click on Login button to login to the site.
+After clicked on login menu, user will be redirected to this page. User need to enter username or email and password then press Enter or click on Login button to login to the site.
 
 ### <a name="item-descriptions">Item descriptions</a>
-* Item-1: Login errors notify text. (will not be show if user access this page by URL).
+* Item-1: Login errors notify text.
 * Item-2: Username or email input field.
 * Item-3: Password input field.
 * Item-4: Login button.
 
 ### <a name="operations">Operations</a>
-* When user access this page by URL:
+* When user access this page:
   * If user has not logged in yet, this page will be shown.
   * If user has logged in, user will be redirected to [Admin home](Admin-home) page.
-* When user is redirected to this page by a failed login:
-  * Item-1 will be shown to prompt user check to the login information.
+* Item-1: when user has a fail login, item-1 will be shown to prompt user check to the login information.
 * Item-4: When user click on, login information will be sent for authentication.
   * If username/email and password matched, user will be redirected to admin home.
   * If username/email and password mismatched, user will be ask to re-check and enter correct login information.
   * If user provide only 1 of 2 field or nothing, user will be prompted to add missing fields.
+  ![Login page - empty user name](https://imgur.com/KJrUvga.jpg)
+  ![Login page - empty password](https://imgur.com/rD2YXPr.jpg)
 
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>

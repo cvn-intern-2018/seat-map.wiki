@@ -94,7 +94,7 @@ This feature require `seat_map` table.
 
 | user_seat |
 |----------|
-| DELETE FROM user_seat WHERE seatmap_id = seatmap_id |
+| DELETE FROM user_seat WHERE seat_map_id = seatmap_id |
 
 ## <a name="param">Parameters of request:</a>
 ### <a name="list">List</a>
