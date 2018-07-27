@@ -83,10 +83,10 @@
     - The seat-map will scroll horizontally
 
  ### <a name="permissions">Permissions</a>
-| Use          | View seat map | Add seat map | Delete seat map  | Edit seat map  |
-| :-------------:|:------:|:------------:|:----:|:----:|
-| Guest users     | :white_check_mark: | :x: | :x: |:x:|
-| Admin      | :white_check_mark:      | :white_check_mark:      |   :white_check_mark: |:white_check_mark: |
+| Use          | View seat map |  Delete seat map  | Edit seat map  |
+| :-------------:|:------------:|:----:|:----:|
+| Guest users     | :white_check_mark: | :x: |:x:|
+| Admin      | :white_check_mark:      |  :white_check_mark: |:white_check_mark: |
 
 
 # <a name="internal">Internal specification</a>
