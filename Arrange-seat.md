@@ -22,11 +22,9 @@
 # <a name="specification">Specification</a>
 ## <a name="arrange-seat">Arrange seat</a>
 ![Arrange seat](https://imgur.com/bEDRUbW.jpg)
-![Arrange seat - empty name](https://imgur.com/32w7mHr.jpg)
-![Arrange seat - empty image](https://imgur.com/qbjzw35.jpg)
 
 ## <a name="summary">Summary</a>
-When admin user created a new seat map or click on edit seat map button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
+When admin user created a new seat map or click on edit button of seat map, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
 
 ### <a name="item-descriptions">Item descriptions</a>
 * Item-1: Text input field seat map name.
@@ -57,10 +55,10 @@ When admin user created a new seat map or click on edit seat map button, admin w
   * If it checks the check box, user's group information in information box of arranged user will be shown.
 * Item-6: When admin clicks on those button, the map image in item-7 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change. There are 4 levels of zoom: x1 - x4 of viewport width.
 * Item-8: 
-  * When admin hovers on item-8 of a user, item-9 of that user will be shown. When admin leaves the mouse from item-8 and item-9 of a user, item-9 of that user will be hidden.
+  * When admin click on item-8 of a user, item-9 of that user will be shown. When admin click on item-8 again, item-9 of that user will be hidden.
   * When admin drags item-8 of a user:
     * If admin drops to item-7, that user will be move to new position where admin droped on item-7.
-    * If admin drops outside of item-7, that user will return to item-2.
+    * If admin drops outside of item-7, that user will return to old position.
 * Item-10: When admin clicks on item-10 of an arraged user, a popup will display to confirm the removing. After confirmation, that user will be removed from item-7 and returns back to item-2.
 * Item-11: As default, the scrollbar is disable. when the seat map size is greater than the viewport, it will be enabled.
 * Item-12: When admin clicks on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
@@ -104,7 +102,7 @@ This feature require `seat_map` table.
 |-------------|---------------|---------|-------------------|
 | Add         | seatmap_id    | String  | Seat map ID       |
 
-* POST /seatmap/save/{seatmap_id}
+* POST /seatmap/edit
 
 | Change type | Parameters    | Value   | Note              |
 |-------------|---------------|---------|-------------------|

@@ -20,38 +20,30 @@
 
 # <a name="specification">Specification</a>
 ## <a name="add-seat-map">Add seat map</a>
-![Add seat map](https://imgur.com/rv5V6DL.jpg)
+![Add seat map](https://imgur.com/pqimhTG.jpg)
 
 ## <a name="summary">Summary</a>
-When admin user click on `Add seat map` button, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
+When admin user click on `Add seat map` button, a popup will be shown on the page. Admin will provide seat map name and image for the seat map arrangement.
 
 ### <a name="item-descriptions">Item descriptions</a>
-* Item-1: Page heading.
-* Item-2: Notify text about input errors.
+* Item-1: Popup heading.
+* Item-2: Close button
 * Item-3: Labels.
-* Item-4: Text marker required field.
-* Item-5: Text input field seat map name.
-* Item-6: File input field seat map image.
-* Item-7: Cancel button.
-* Item-8: Create seat map button.
-* Item-9: Text note for seat map image file.
+* Item-4: Text input field seat map name.
+* Item-5: File input field seat map image.
+* Item-6: Cancel button.
+* Item-7: Create seat map button.
 
 ### <a name="operations">Operations</a>
-* Item-2: Only display when there are exceptions with inputs user submitted, including:
-  * Seat map name must not empty.
-  * Seat map image must not empty.
-  * Unsupported file type, please try another file.
-  * The dimensions of the image is too small, please try another image has width and height larger than 500 pixel.
-  
-  Conditions for exceptions are in item-9.
-* Item-5: This item is limited to 100 characters.
-* Item-6: When user clicks on `Browser` button, a dialog will appear allow user to select an image file from local computer to use as the seat map.
-  * Supported file types are jpg, png. gif, bmp.
+* Item-2, item-6: when user clicks on these buttons, the popup will be hidden.
+* Item-4: This item is limited to 100 characters.
+* Item-5: When user clicks on `Browser` button, a dialog will appear allow user to select an image file from local computer to use as the seat map.
+  * Supported file types are jpg, png, gif, bmp and svg.
+  * Minimum file dimension are 300 x 300 pixels
   * Maximum file size is 5MB.
-* Item-7: When user clicks on, the browser will be redirect to the home page.
-* Item-8: When user clicks on:
+* Item-7: When user clicks on:
   * If user has provided all the information, data will be saved to the database and its ID will be used as the name for seat map image after uploading to the server; image will be stored at `/public/seat-map` user will be directed to [Arrange seat](Arrange-seat) page.
-  * If user provided a file which is not supported, the page will reload and item-2 will have a notification about file type support.
+  * If user provided a file which is not supported, the page will reload and notification box on [Home page](Home-view) will show the errors.
   * If user has not providing data in item-5 or item-6, user will be prompted right on that site.
   ![Add seat map - empty seat map name](https://imgur.com/32w7mHr.jpg)
   ![Add seat map - empty seat map image](https://imgur.com/qbjzw35.jpg)
