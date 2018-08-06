@@ -9,85 +9,72 @@
     * [List](#list)
 # <a name="specification">Specification</a>
 ## <a name="aed">Add/Edit/Delete a group</a>
-![Screen](http://sv1.upsieutoc.com/2018/07/27/Captured6d7f07eb6e6d8e5.png)
+![Screen](https://imgur.com/iLR6xsr.jpg)
 ## <a name="summary">Summary</a>
-Admin can add, edit or delete the name and members of a group by clicking on the "Groups" link
+When click on `Groups` menu on header, admin will be redirected to this page.
+Admin can add, edit or delete groups so as change the membership of member in group link.
 > Item descriptions <a name="itemdescriptions"></a>
-* Item-1: "Groups" link.
-* Item-2: An area to add a new group.
-* Item-3: "Group name" label.
-* Item-4: A button to delete a group.
-* Item-5: A button change the name of the group.
-* Item-6: An area to display all groups.
-* Item-7: An area to display all members of a group.
-* Item-8: A button to remove users.
-* Item-9: A button to add users.
-* Item-10: Search tool.
-* Item-11: An area to display members not belonging to the chosen group.
-* Item-12: A button to discard changes.
-* Item-13: A button to save changes.
+* Item-1: Page heading.
+* Item-2: Group manage area.
+* Item-3: Area label.
+* Item-4: Add group button.
+* Item-5: Name of selecting group heading.
+* Item-6: New group name input field.
+* Item-7: Group's member multiple select.
+* Item-8: Non-member multiple select.
+* Item-9: Add text with left arrow background image.
+* Item-10: Group items.
+* Item-11: Group name editing button.
+* Item-12: Group deleting button.
+* Item-13: Remove text with right arrow background image.
+* Item-14: Button save all membership changing.
+* Item-15: Button discard all membership changing.
+* Item-16: Button cancel.
+
 > <a name="operations">Operations</a>
-* Item-1: 
-  * When you hover the mouse pointer over it, the link changes to orange.
-  * When you click on it, the link changes to orange.
-* Item-2:
-  * Include a text field and a button.
-  * Steps to create a new group:
-    * Enter a name in the text field.
-    * Rules of the name.
-      * Contain at least one letter.
-      * Do not contain special characters.
-    * Click on the button on the right.
-    * The new group will be inserted on top of the list.
-  * When you hover the mouse pointer over the button
-    * The color background changes.
-    * The size increases.
-* Item-3:
-  * Display the name of a group.
-  * When you click on it
-    * The background color changes to green
-    * All members of the group will be displayed on Item-7.
-* Item-4: 
-  * When you hover the mouse pointer over it
-    * The color background changes.
-    * The size increases. 
-  * When you click on it, a message should appear to confirm your action.
+* Item-4: On item-4 clicked:
+  * When there's no unsaved membership change.
+    * If item-6 has no value, a prompt of browser will appear to remind user to fill the item-6.
+    ![Prompt to add group name](https://imgur.com/CAUF0hZ.jpg)
+    * If item-6 has a value same as name of a existed group or longer than 100 characters, an error notification will
+    appear to anounce about the errors.
+    * If item-6 has an available name and short than 100 characters, the name of the group will be changed to new name.
+  * When there're some membership changing, a popup will appear to confirm about next action.
+    * If admin selects `Close`, the popup will be hidden and and no change need to make.
+    * If admin selects `Discard`, all last changing about membership will be discarded and new group will be add
+    * If admin selects `Save change`, all changing of membership will be saved and the page will be reloaded.
+    ![Popup confirm action](https://imgur.com/U96s7D3.jpg)
+* Item-9: On item-9 clicked, selected options in item-8 will be hidden, corresponding options will be shown in item-7.
+* Item-10: On one of item in item-10 clicked:
+  * If there no changing about membership of last selected group, group item's background color will be changed to gray,
+  item-5, item-7 and item-8 will be updated:
+    * Item-5: Change to name of group has just been selected.
+    * Item-7: All members of selected group will be shown, the rest will be hidden.
+    * Item-8: All user which are not member of selected group will be shown, the rest will be hidden.
+  * If there are some changing about membership of last selected group, a popup will be shown to ask for user action
+    * If admin selects `Close`, the popup will be hidden and and no change need to make.
+    * If admin selects `Discard`, all last changing about membership will be discarded and item-5, item-7, item-8 will 
+    be update to new selected group like mentioned above.
+    * If admin selects `Save change`, all changing of membership will be saved and the page will be reloaded.
+* Item-11: When admin clicks on item-11 of a group item, label of that item will be hidden and replaced with a text 
+input with value is the current name of that group. Concurrently, item-11 and item-12 of that group item will be change
+to `Save` item and `Close` item like below. After changing value of the field:
+  * If admin click on `Save` button or lose focus on the field, new name will be validated:
+    * If the name is available or same as its old name, the group's name will be changed and item-5 and item-10 of group 
+    item will be updated, input field will be hidden so as `Save` and `Close` buttons, the item-10, item-11 and item-12
+    of group item will be back.
+    * If the name is existed, the value of input field will be changed to old value and a notification will be shown to
+    announce about the error. The notification will be disappeared after 5 seconds.
+    ![Edit group name with error box](https://imgur.com/3ERPPBB.jpg)
+* Item-12: on item-12 clicked:
+  * When there's no unsaved membership change, a popup will be shown to confirm about deletion:
+    * If admin click on delete button, that group will be deleted.
+    * If admin click on cancel button, the popup will be hidden.
+  * When there're some unsaved membership change, a popup will be shown to confirm about next action:
+    * If admin selects `Close`, the popup will be hidden and and no change need to make.
+    * If admin selects `Discard`, all last changing about membership will be discarded and group will be deleted.
+    * If admin selects `Save change`, all changing of membership will be saved and the page will be reloaded.
 
- ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture.png)
-* Item-5: 
-  * When you hover the mouse pointer over it
-    * The color background changes.
-    * The size increases.
-  * When you click on it
-    * A pop-up will be displayed for you to enter a new name.
- 
-    ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture4ab18a693fc49772.png)
-    * A warning message will be displayed in case the name does not follow the rules or is the same with another one.
-
-    ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture8631324a796893d2.png)
-
-     ![Confirmation](https://upanhtocdo.com/images/2018/07/27/Capture6a5b53885faf479f.png)
-
-  * Rules of the name
-    * Contain at least one letter.
-    * Do not contain special characters.
-* Item-6: When there are too many items, there will be a scroll bar to help you scroll up and down.
-* Item-7: When there are too many items, there will be a scroll bar to help you scroll up and down.
-* Item-8: 
-  * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there are no members displayed on Item-7.
-  * When you click on it, members displayed and chosen on Item-7 will be transferred into Item-11.
-* Item-9:
-  * When you hover the mouse pointer over it, the background color changes to red.
-  * Disabled if there are no members displayed on Item-11.
-  * When you click on it, members displayed and chosen on Item-11 will be transferred into Item-7.
-  * A message should be displayed to confirm your action in case there are any members belonging to other groups.
-* Item-10: You can type any keywords to filter the list displayed on Item-11.
-* Item-11:
-  * The initial list includes all the members not belonging to the chosen group.   
-  * When there are too many items, there will be a scroll bar to help you scroll up and down.
-* Item-12: When you click on it, all the changes you have made on Item-7 will be discarded.
-* Item-13: When you click on it, all the changes you have made on Item-7 will be saved.
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
