@@ -78,53 +78,99 @@ to `Save` item and `Close` item like below. After changing value of the field:
 # <a name="internalspecification">Internal specification</a>
 ## <a name="schemedata">Schema, data</a>
 ### Schema
-> "user_group" table
-  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.  
+> "user_groups" table
+  * [Click here](https://github.com/cvn-intern-2018/seat-map/wiki/Database) for more information.
+
 ### Data
-> Operations on "user_group" table
-* Delete <table>
-    <th>DELETE FROM user_group WHERE id = user_group_id</th>
-  </table>
-* Add <table>
-    <th> INSERT INTO user_group (name)
-         VALUES (user_group_name)</th>
-  </table> 
-* Update <table>
-    <th>Update user_group SET name = user_group_name WHERE id = user_group_id</th>
-  </table>  
+> Operations on "user_groups" table
+
+* Add 
+  | user_groups |
+  |---|
+  | INSERT INTO user_groups (name) VALUES (user_group_name) |
+  
+* Update
+  | user_groups |
+  |---|
+  | Update user_groups SET name = user_group_name WHERE id = user_group_id |
+  
+* Delete
+  | user_groups |
+  |---|
+  | DELETE FROM user_groups WHERE id = user_group_id |
+
+> Operations on "users" table
+* Update membership
+  | users |
+  |---|
+  | Update users SET user_group_id = new_user_group_id WHERE user_group_id IN (added_user_ids) |
+  | Update users SET user_group_id = unassigned_group_id WHERE user_group_id IN (removed_user_ids) |
+  * unassigned_group_id
+
 ##  <a name="parametersofrequest">Parameters of request</a>
 > <a name="list">List</a>
-  * POST /group/save/
-  <table>
-    <th>Change type</th>
-    <th>Parameters</th>
-    <th>Value</th>
-    <th>Note</th>
-    <tr>
-      <td>Add</td>
-      <td>user_group_id</td>
-      <td>string</td>
-      <td>id of a group</td>
-    </tr>
-  </table>
+  * POST /group-setting/new/
+  
+  | Change type | Parameters | Value | Note |
+  |---|---|---|---|
+  | Add | user_group_name | string | Name of new group |
+
+  * POST /group-setting/edit/
+
+  | Change type | Parameters | Value | Note |
+  |---|---|---|---|
+  | Add | user_group_id | int | Id of editing group |
+  | Add | user_group_name | string | New name of editing group |
+
+  * POST /group-setting/delete/
+
+  | Change type | Parameters | Value | Note |
+  |---|---|---|---|
+  | Add | user_group_id | int | Id of deleting group |
+
+  * POST /group-setting/update-user/
+
+  | Change type | Parameters | Value | Note |
+  |---|---|---|---|
+  | Add | new_user_group_id | int | Id of group user are moved to |
+  | Add | added_user_ids | array | Ids of users added to the group |
+  | Add | removed_user_ids | array | Ids of users removed from the group |
   
 # Checklist
+## Add new group
+* Success
+  * Group's trimmed name contains 1 to 100 characters.
+  * Group's trimmed name is different from other groups's name.
+* Failure
+  * Group's trimmed name doesn't has any characters.
+  * Group's trimmed name has more than 100 characters.
+  * Group's trimmed name is same as other group's name.
+  * Able to perform an XSS attack.
+
 ## Change the name of groups
 * Success
-  * Contain at least one letter.
-* Fail
-  * Leave the input blank.
-  * Contain special characters.
-  * The same name with another group.
-  * Try to make a SQL injection attack.
-## Add users to a group
-* Success
-  * The users do not belong to any groups.
-  * You confirm the action in case there are any users belonging to other groups.
-* Fail
-  *  You do not confirm your action in case there are any users belonging to other groups.
+  * Group's trimmed name contains 1 to 100 characters.
+  * Group's trimmed name is different from other groups's name.
+* Failure
+  * Group's trimmed name doesn't has any characters.
+  * Group's trimmed name has more than 100 characters.
+  * Group's trimmed name is same as other group's name.
+  * Able to perform an XSS attack.
+  * Able to perform an SQL injection attack.
+
 ## Delete a group
 * Success
   * The action has been confirmed before.
-* Fail
+* Failure
   * The action has not been confirmed before.
+  * Able to perform an SQL injection attack.
+
+## Update membership of a group
+* Success
+  * The added users are set to new group and removed user are set to unassigned group.
+  * Users must not be able to removed from unassigned group.
+* Failure
+  * You do not confirm your action in case there are any users belonging to other groups.
+  * Able to remove users from unassigned group.
+  * Able to perform an SQL injection attack.
+  

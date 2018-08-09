@@ -21,48 +21,55 @@
 
 # <a name="specification">Specification</a>
 ## <a name="arrange-seat">Arrange seat</a>
-![Arrange seat](https://imgur.com/bEDRUbW.jpg)
+![Arrange seat](https://imgur.com/niJEZUi.jpg)
 
 ## <a name="summary">Summary</a>
 When admin user created a new seat map or click on edit button of seat map, admin will be directed to this page. Admin will provide seat map name and image for the seat map arrangement.
 
 ### <a name="item-descriptions">Item descriptions</a>
-* Item-1: Text input field seat map name.
-* Item-2: User list.
-* Item-3: User search field.
-* Item-4: Checkbox toggle display name under arranged user's avatar.
-* Item-5: Checkbox toggle display user group in arranged user's information box.
-* Item-6: Buttons zoom in/out seat map.
-* Item-7: Arrange seat area.
-* Item-8: Arranged user on seat map.
-* Item-9: Arranged user's information box.
-* Item-10: Button remove arranged user from seat map.
-* Item-11: Scrollbar to view large seat map or zoom.
-* Item-12: Button discard all unsaved change on seat map.
-* Item-13: Button save changes on seat map.
+* Item-1: Search for arranged user.
+* Item-2: Buttons zoom in/out seat map.
+* Item-3: Seat map name heading.
+* Item-4: Text input field seat map name.
+* Item-5: Checkbox toggle display name under arranged user's avatar.
+* Item-6: Checkbox toggle display user group in arranged user's information box.
+* Item-7: Search for not arranged user.
+* Item-8: User list.
+* Item-9: Arrange seat area.
+* Item-10: Arranged user on seat map.
+* Item-11: Arranged user's information box.
+* Item-12: Button remove arranged user from seat map.
+* Item-13: Button discard all unsaved change on seat map.
+* Item-14: Button save changes on seat map.
+* Item-15: Scrollbar to view large seat map or zoom.
 
 ### <a name="operations">Operations</a>
-* Item-1: Display seat map name in the box and allow to edit. This item is limited to 100 characters.
-* Item-2: When admin drags a user from item-2:
-  * If admin drops to item-7, that user will be disappeared from item-2 and appear on item 7.
-  * If admin drops outside of item-7, that user will return to item-2.
-* Item-3: When admin types some text in the item-3, after 0.5s without changing, users in item-2 will be filtered to users have the name matched with the keyword excluding arranged users.
-* Item-4: When admin toggles item-4:
+* Item-7: When admin types some text in the item-7, after 0.1s without changing, users in item-9 will be filtered to users have the name matched with the keywords.
+* Item-2: When admin clicks on those button, the map image in item-9 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change. There are 4 levels of zoom: x1 - x4 of viewport width.
+  * As default zoom level is at x1.
+  * While on x1 zoom, zoom-out button will be disabled.
+  * While on x4 zoom, zoom-in button will be disabled.
+* Item-4: Display seat map name in the box and allow to edit. This item is limited to 100 characters.
+* Item-5: When admin toggles item-5:
   * If it unchecks the check box, names under avatar of arranged users will be hidden.
   * If it checks the check box, names under avatar of arranged users will be shown.
-* Item-5: When admin toggles item-5:
+* Item-6: When admin toggles item-6:
   * If it unchecks the check box, user's group information in information box of arranged user will be hidden.
   * If it checks the check box, user's group information in information box of arranged user will be shown.
-* Item-6: When admin clicks on those button, the map image in item-7 will be zoom in/out, avatars of arranged users will follow to correct position but its size not change. There are 4 levels of zoom: x1 - x4 of viewport width.
-* Item-8: 
-  * When admin click on item-8 of a user, item-9 of that user will be shown. When admin click on item-8 again, item-9 of that user will be hidden.
-  * When admin drags item-8 of a user:
-    * If admin drops to item-7, that user will be move to new position where admin droped on item-7.
-    * If admin drops outside of item-7, that user will return to old position.
-* Item-10: When admin clicks on item-10 of an arraged user, a popup will display to confirm the removing. After confirmation, that user will be removed from item-7 and returns back to item-2.
-* Item-11: As default, the scrollbar is disable. when the seat map size is greater than the viewport, it will be enabled.
-* Item-12: When admin clicks on item-12, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
-* Item-13: When admin clicks on item-13, all changes will be validated and saved if all inputs passed the validation. Then, the site will be redirected to detail page of that seat map. Otherwise, errors will be prompted to the admin.
+* Item-7: When admin types some text in the item-7, after 0.1s without changing, users in item-8 will be filtered to users have the name matched with the keyword excluding arranged users.
+* Item-8: When admin drags a user from item-8:
+  * If admin drops to item-9, that user will be disappeared from item-8 and appear on item-9.
+  * If admin drops outside of item-9, that user will return to item-8.
+* Item-10: 
+  * When admin click on item-10 of a user, item-11 of that user will be shown. When admin click on item-10 again, item-11 of that user will be hidden.
+  * When admin drags item-10 of a user:
+    * If admin drops to item-9, that user will be move to new position where admin droped on item-9.
+    * If admin drops to item-8, that user will be removed from item-9 and turn back to item-8.
+    * If admin drops anywhere else, that user will return to old position.
+* Item-12: When admin clicks on item-12 of an arraged user, a popup will display to confirm the removing. After confirmation, that user will be removed from item-9 and returns back to item-8.
+* Item-13: When admin clicks on item-13, all unsaved change will be discard, then the page will be directed to detail page of that seat map.
+* Item-14: When admin clicks on item-14, all changes will be validated and saved if all inputs passed the validation. Then, the site will be redirected to detail page of that seat map. Otherwise, errors will be prompted to the admin.
+* Item-15: As default, the scrollbar is disable. when the seat map size is greater than the viewport, it will be enabled.
    
 # <a name="internal">Internal specification</a>
 ## <a name="schema-data">Schema, data</a>
@@ -115,4 +122,15 @@ This feature require `seat_map` table.
 None
 
 # <a name="checklist">Checklist</a>
-View checklist at [Checklist arrange seat](_checklist-arrange-seat)
+
+| Seat map title | Seat map setting | Expectation response |
+|---|---|---|
+| *<span style="color:gray">Empty</span>* | Any | Ask user to fill |
+| Any | **<span style="color:red">Non-JSON**/**<span style="color:red">Invalid JSON</span>** | Warn user about system intervention, try to re-collect data and ask for re-submit |
+| Any | **<span style="color:green">Valid</span>** | Save the image at `seat-map` folder with the name is the ID of the seat map.<br>Redirect to `Arrange seat` page|
+
+* *<span style="color:gray">Empty</span>*: Leave the fill empty.
+* Any: Filled by any data.
+* **<span style="color:red">Non-JSON</span>**: A normal string without JSON format.
+* **<span style="color:red">Invalid JSON</span>**: A JSON-formated string doesn't has required properties.
+* **<span style="color:green">Valid</span>**: A string with JSON parsable and has required properties.
